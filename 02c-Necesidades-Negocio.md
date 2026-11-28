@@ -12,3 +12,4 @@ _El porqué de alto nivel del proyecto: qué problema de negocio resuelve._
 | N-6 | Brindar una buena experiencia de usuario para todos los perfiles, que sea un proceso intuitivo y fluido |
 | N-7 | Reducir los costos de certificaciones para organismos de certificacion y candidatos, con la eliminacion de la necesidades de transporte, de locaciones fisicas y otros gastos asociados a al presencialidad |
 | N-8 | Escalar a nuevos tipos de certificacion, dejar la puerta abierta al crecimiento y a la implementacion de nuevos tipos de examenes y de nuevas disciplinas |   
+| N-9 | Dar un ambiente virtual donde instituciones educativas interesadas en apoyar a los candidatos previo a su certificacion puedan ofrecer material educativo de estudio |

@@ -27,6 +27,9 @@ cada actor para que se cumpla la necesidad de negocio._
 |NI-20| Candidato | Acceder a una pasarela de pagos al momento de iniciar que sea sencilla para gestionar pagos por las certificaciones o material de estudio que lo exijan | N-16 | 
 |NI-21| Organismo de certificacion e insituciones educativas | Recibir a traves de una pasarela de pagos las retribuciones por el material adquirido mediante la pagina despues del calculo de comision por uso de la pagina | N-16 |
 |NI-22| Administrador | Revisar los reportes del sistema antifraude cuando reciba una apelacion para decidir si la anulacion del examen fue justa | N-13 |
+|NI-23| Organismo de certificacion | Poder incluir en los examenes de certificacion preguntas de opcion multiple o preguntas abiertas | N-04, N-08 |
+|NI-24| Organismo de certificacion | Subir las respuestas esperadas para alimentar el proceso de calificación automatizada de sus exámenes| N-04, N-07 |
+|NI-25| Organismo de certificacion | Contar con un banco de preguntas amplio del cual se seleccionen aleatoriamente los ítems de cada evaluación, minimizando que en dos intentos diferentes se reciba exactamente el mismo examen. | N-02, N-03 |
 
 
 

@@ -24,8 +24,8 @@ cada actor para que se cumpla la necesidad de negocio._
 |NI-17| Empresas | Certificar la validez de los certificados presentados por sus candidatos | N-02, N-15 |
 |NI-18| Empresas | Poder confiar en que los certificados reflejan conocimientos y capacidades reales | N-03 |
 |NI-19| Empresas | Acceder a la verificacion de certificacos sin necesidad de un proceso largo de resgistro | N-15 |
-|NI-20| Candidato | Acceder a una pasarela de pagos al momento de iniciar que sea sencilla para gestionar pagos por las certificaciones o material de estudio que lo exijan |
-|NI-21| Organismo de certificacion e insituciones educativas | Recibir a traves de una pasarela de pagos las retribuciones por el material adquirido mediante la pagina despues del calculo de comision por uso de la pagina |
+|NI-20| Candidato | Acceder a una pasarela de pagos al momento de iniciar que sea sencilla para gestionar pagos por las certificaciones o material de estudio que lo exijan | N-16| 
+|NI-21| Organismo de certificacion e insituciones educativas | Recibir a traves de una pasarela de pagos las retribuciones por el material adquirido mediante la pagina despues del calculo de comision por uso de la pagina | N-16|
 
 
 

@@ -10,7 +10,8 @@ cada actor para que se cumpla la necesidad de negocio._
 | | Poder acceder a material de estudio y de apoyo previo a la certificacion | N-09 |
 | | Presentar el examen de forma justa y clara | N-06, N-02 |
 | | Obtener sus resultados y certificación de forma oportuna | N-01 |
-| | Poder recibir soporte sobre cualquier inconveniente | 
+| | Poder recibir soporte sobre cualquier inconveniente con el funcionamiento de la pagina | N-06 |
+| | Contar con una interfaz que sea amigable si se tiene alguna discapacidad, visual o auditiva | N-06 |
 
 
 > Los requisitos funcionales y no funcionales (desglose de estas

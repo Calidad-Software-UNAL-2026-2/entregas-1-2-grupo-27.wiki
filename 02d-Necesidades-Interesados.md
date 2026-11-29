@@ -5,7 +5,7 @@ cada actor para que se cumpla la necesidad de negocio._
 
 |ID | Interesado | Necesidad | Relacionada con (necesidad de negocio) |
 |---|---|---|---|
-|NI-01| Usuario no administrador (candidato, organismo de certificacion, institucion educativa o empresa) | Registrarse en la plataforma de forma facil y segura | N-01, N-05, N-06, N-12 |
+|NI-01| Usuario no administrador (candidato, organismo de certificacion, institucion educativa o empresa) | Registrarse e ingresar en la plataforma de forma facil y segura | N-01, N-05, N-06, N-12 |
 |NI-02| Candidato | Programar un examen y presentarlo en la fecha establecida | N-01, N-06 |
 |NI-03| Candidato | Poder acceder a material de estudio y de apoyo previo a la certificacion | N-09 |
 |NI-04| Candidato | Presentar el examen de forma justa y clara | N-06, N-01 |

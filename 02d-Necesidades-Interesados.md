@@ -10,7 +10,7 @@ cada actor para que se cumpla la necesidad de negocio._
 |NI-03| Candidato | Poder acceder a material de estudio y de apoyo previo a la certificacion | N-09 |
 |NI-04| Candidato | Presentar el examen de forma justa y clara | N-06, N-01 |
 |NI-05| Candidato | Obtener sus resultados y certificación de forma oportuna | N-01 |
-|NI-06| Candidato | Poder recibir soporte sobre cualquier inconveniente con el funcionamiento de la pagina | N-06 |
+|NI-06| Usuario no administrador (candidato, organismo de certificacion, institucion educativa o empresa) | Poder recibir soporte sobre cualquier inconveniente con el funcionamiento de la pagina | N-06 |
 |NI-07| Candidato | Tener recurso de apelacion sobre las decisiones automaticas hechas por el sistema antifraude | N-13 |
 |NI-08| Candidato | Contar con una interfaz que sea amigable si se tiene alguna discapacidad, visual o auditiva | N-06 |
 |NI-09| Candidato | Tener un respaldo de mis respuestas dadas si pierdo conectividad o hay un fallo tecnico durante la realizacion de alguna prueba de certificacion | N-14 |

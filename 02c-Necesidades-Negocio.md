@@ -4,12 +4,17 @@ _El porqué de alto nivel del proyecto: qué problema de negocio resuelve._
 
 | ID  | Necesidad                    |
 | :-- | :--------------------------- |
-| N-1 | Facilitar el acceso a la certificacion profesional, democratizando la certificacion laboral en cualquier ambitos |
-| N-2 | Generar credenciales certificables y confiables que permitan que las empresas confien en nuestros candidatos certificados y nuestro proceso |
-| N-3 | Asegurar transparencia e integridad en nuestro proceso de certificacion, reducir al maximo la probabilidad de que nuestros certificados puedan ser poco confiables por situaciones derivadas de fraude en la presentacion de examenes |
-| N-4 | Ofrecer a organismos de certificacion una plataforma para compartir sus certificaciones y poder realizarlas con un proceso totalmente virtual desde la inscripcion hasta la expedicion del certificado |
-| N-5 | Proteger los datos personales de los usuarios, asegurar una navegacion segura desde cualquiera de los perfiles de usuario dentro de la pagina y la privacidad de los datos que ellos ingresen |
-| N-6 | Brindar una buena experiencia de usuario para todos los perfiles, que sea un proceso intuitivo y fluido, incluso para personas con discapacidades visules o auditivas, asimismo, que los usuarios puedan solicitar soporte en caso de errores de sistema |
-| N-7 | Reducir los costos de certificaciones para organismos de certificacion y candidatos, con la eliminacion de la necesidades de transporte, de locaciones fisicas y otros gastos asociados a al presencialidad |
-| N-8 | Escalar a nuevos tipos de certificacion, dejar la puerta abierta al crecimiento y a la implementacion de nuevos tipos de examenes y de nuevas disciplinas |   
-| N-9 | Dar un ambiente virtual donde instituciones educativas interesadas en apoyar a los candidatos previo a su certificacion puedan ofrecer material educativo de estudio |
+| N-01 | Facilitar el acceso a la certificacion profesional, democratizando la certificacion laboral en cualquier ambitos |
+| N-02 | Generar credenciales certificables y confiables que permitan que las empresas confien en nuestros candidatos certificados y nuestro proceso |
+| N-03 | Asegurar transparencia e integridad en nuestro proceso de certificacion, reducir al maximo la probabilidad de que nuestros certificados puedan ser poco confiables por situaciones derivadas de fraude en la presentacion de examenes |
+| N-04 | Ofrecer a organismos de certificacion una plataforma para compartir sus certificaciones y poder realizarlas con un proceso totalmente virtual desde la inscripcion hasta la expedicion del certificado |
+| N-05 | Proteger los datos personales de los usuarios, asegurar una navegacion segura desde cualquiera de los perfiles de usuario dentro de la pagina y la privacidad de los datos que ellos ingresen |
+| N-06 | Brindar una buena experiencia de usuario para todos los perfiles, que sea un proceso intuitivo y fluido, incluso para personas con discapacidades visules o auditivas, asimismo, que los usuarios puedan solicitar soporte en caso de errores de sistema |
+| N-07 | Reducir los costos de certificaciones para organismos de certificacion y candidatos, con la eliminacion de la necesidades de transporte, de locaciones fisicas y otros gastos asociados a al presencialidad |
+| N-08 | Escalar a nuevos tipos de certificacion, dejar la puerta abierta al crecimiento y a la implementacion de nuevos tipos de examenes y de nuevas disciplinas |   
+| N-09 | Dar un ambiente virtual donde instituciones educativas interesadas en apoyar a los candidatos previo a su certificacion puedan ofrecer material educativo de estudio |
+| N-10 | Asegurar un entorno digital seguro y confiable para los usuarios, dotando a los administradores de herramientas de moderación que permitan retirar publicaciones o certificaciones de instituciones educativas con material violento o ilícito | 
+| N-11 | Dotar al equipo administrativo de paneles de analítica sobre el comportamiento de los usuarios y la popularidad del catálogo, permitiendo identificar tendencias de interés y gestionar estratégicamente la oferta de certificaciones. |
+| N-12 | Establecer procesos estructurados de registro, acreditación y administración de cuentas para todos los actores (candidatos, empresas, instituciones y organismos), garantizando que cada perfil opere con los permisos adecuados dentro del ecosistema. |
+| N-13 | Garantizar evaluacion justa de los candidatos, brindando recurso de apelaciones en caso tal que no esten de acuerdo con calificaciones o caracterizaciones de fraude en sus examenes. |
+| N-14 | Asegurar disponibilidad continua de la pagina y resiliencia en casos de fallos tecnicos o de conectividad |

@@ -19,3 +19,4 @@ _El porqué de alto nivel del proyecto: qué problema de negocio resuelve._
 | N-13 | Garantizar evaluacion justa de los candidatos, brindando recurso de apelaciones en caso tal que no esten de acuerdo con calificaciones o caracterizaciones de fraude en sus examenes. |
 | N-14 | Asegurar disponibilidad continua de la pagina y resiliencia en casos de fallos tecnicos o de conectividad |
 | N-15 | Brindar un espacio a las empresas donde puedan garantizar la validez y vigencia de los certificados que les sean enviados durante procesos de contratacion expedidos por medio de nuestra pagina sin tener que pasar por un proceso largo de registro |
+| N-16 | Conectar una pasarela de pagos para gestionar los pagos de los candidatos por los examenes de certificacion, acceso a material de estudio y el pago a los organismos de certificacion y a las instituciones educativas de lo recaudado en la pagina |

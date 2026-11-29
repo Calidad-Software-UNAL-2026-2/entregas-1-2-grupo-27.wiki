@@ -21,9 +21,9 @@ cada actor para que se cumpla la necesidad de negocio._
 |NI-14| Administrador | Gestionar todo el material publicado en la pagina | N-10 |
 |NI-15| Administrador | Atender a solicitudes de soporte de los demas usuarios de la pagina | N-06 |
 |NI-16| Administrador | Analizar el comportamiento de la pagina, consultar metricas de uso de la pagina y certificaciones mas consultadas | N-11 |
-|NI-17| Empresas | Certificar la validez de los certificados presentados por sus candidatos | N-02 |
+|NI-17| Empresas | Certificar la validez de los certificados presentados por sus candidatos | N-02, N-15 |
 |NI-18| Empresas | Poder confiar en que los certificados reflejan conocimientos y capacidades reales | N-03 |
-
+|NI-19| Empresas | Acceder a la verificacion de certificacos sin necesidad de un proceso largo de resgistro | N-15 |
 
 
 

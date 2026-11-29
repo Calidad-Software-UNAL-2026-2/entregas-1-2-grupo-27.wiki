@@ -7,6 +7,10 @@ cada actor para que se cumpla la necesidad de negocio._
 |---|---|---|
 | Candidato | Registrarse en la plataforma de forma facil y segura | N-01, N-05, N-06 |
 | | Programar un examen y presentarlo en la fecha establecida | N-01, N-06 |
+| | Poder acceder a material de estudio y de apoyo previo a la certificacion | N-09 |
+| | Presentar el examen de forma justa y clara | N-06, N-02 |
+| | Obtener sus resultados y certificación de forma oportuna | N-01 |
+| | Poder recibir soporte sobre cualquier inconveniente | 
 
 
 > Los requisitos funcionales y no funcionales (desglose de estas

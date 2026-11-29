@@ -30,7 +30,7 @@ cada actor para que se cumpla la necesidad de negocio._
 |NI-23| Organismo de certificacion | Poder incluir en los examenes de certificacion preguntas de opcion multiple o preguntas abiertas | N-04, N-08 |
 |NI-24| Organismo de certificacion | Subir las respuestas esperadas para alimentar el proceso de calificación automatizada de sus exámenes| N-04, N-07 |
 |NI-25| Organismo de certificacion | Contar con un banco de preguntas amplio del cual se seleccionen aleatoriamente los ítems de cada evaluación, minimizando que en dos intentos diferentes se reciba exactamente el mismo examen. | N-02, N-03 |
-
+|NI-26| Organismo de certificacion, institucion educativa | Poder presentar un recurso de apelacion cuando se decida eliminar alguna de las publicaciones por ser violentos o contener material ilicito | N-10 |
 
 
 

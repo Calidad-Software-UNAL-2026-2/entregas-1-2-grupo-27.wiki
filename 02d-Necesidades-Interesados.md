@@ -31,6 +31,23 @@ cada actor para que se cumpla la necesidad de negocio._
 |NI-24| Organismo de certificacion | Subir las respuestas esperadas para alimentar el proceso de calificación automatizada de sus exámenes| N-04, N-07 |
 |NI-25| Organismo de certificacion | Contar con un banco de preguntas amplio del cual se seleccionen aleatoriamente los ítems de cada evaluación, minimizando que en dos intentos diferentes se reciba exactamente el mismo examen. | N-02, N-03 |
 |NI-26| Organismo de certificacion, institucion educativa | Poder presentar un recurso de apelacion cuando se decida eliminar alguna de las publicaciones por ser violentos o contener material ilicito | N-10 |
+| _NI-27_ | _Candidato_ | _Conocer en todo momento el tiempo restante del examen_ | _N-06_ |
+| _NI-28_ | _Candidato_ | _Poder dar por terminado el examen en cualquier momento y enviar sus respuestas_ | _N-06, N-13_ |
+| _NI-29_ | _Candidato_ | _Saber antes de iniciar el examen que monitoreo se hara (camara, gestos solicitados, bloqueo de pestaña) y autorizar el acceso a su camara_ | _N-03, N-05_ |
+| _NI-30_ | _Candidato_ | _Que las imagenes de su camara y los registros del sistema antifraude se traten de forma confidencial y solo los consulte quien deba revisarlos_ | _N-05_ |
+| _NI-31_ | _Candidato_ | _Recibir en sus respuestas abiertas una calificacion con el mismo criterio que los demas candidatos_ | _N-13, N-17_ |
+| _NI-32_ | _Candidato_ | _Compartir su certificado con empleadores de forma que estos puedan verificarlo por si mismos (codigo QR o codigo alfanumerico)_ | _N-02, N-15_ |
+| _NI-33_ | _Candidato_ | _Presentar el examen desde su propio dispositivo y navegador, sin tener que desplazarse a un lugar fisico_ | _N-01, N-07, N-18_ |
+| _NI-34_ | _Organismo de certificacion_ | _Actualizar y retirar sus certificaciones cuando cambien sus contenidos o dejen de ofrecerse_ | _N-04_ |
+| _NI-35_ | _Organismo de certificacion_ | _Incorporar nuevos formatos de evaluacion ademas de los formularios, como videoexamenes o envio de archivos_ | _N-04, N-08_ |
+| _NI-36_ | _Organismo de certificacion_ | _Consultar los resultados de los candidatos que presentaron sus examenes_ | _N-04, N-17_ |
+| _NI-37_ | _Instituciones educativas_ | _Asociar su material de estudio a una certificacion especifica, para que lo encuentren los candidatos que la van a presentar_ | _N-09_ |
+| _NI-38_ | _Instituciones educativas_ | _Subir material en distintos formatos (PDF, MP4, JPG u otros) sin restricciones mas alla de un tamaño maximo por archivo_ | _N-09_ |
+| _NI-39_ | _Administrador_ | _Gestionar los examenes y certificaciones publicados en la plataforma_ | _N-04, N-10_ |
+| _NI-40_ | _Administrador_ | _Revisar los resultados de los examenes y generar informes de desempeño de la plataforma_ | _N-11, N-17_ |
+| _NI-41_ | _Administrador_ | _Gestionar los accesos y permisos de cada tipo de usuario_ | _N-05, N-12_ |
+| _NI-42_ | _Administrador_ | _Monitorear la disponibilidad y el funcionamiento de la plataforma para reaccionar ante fallas_ | _N-14_ |
+| _NI-43_ | _Usuario no administrador (candidato, organismo de certificacion, institucion educativa o empresa)_ | _Usar la plataforma desde los navegadores mas comunes (basados en Chromium, Firefox y Safari) y desde distintos dispositivos_ | _N-18_ |
 
 
 

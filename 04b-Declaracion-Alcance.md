@@ -56,7 +56,7 @@ _Herramienta libre (diagrams.net, PowerPoint, Excel, a mano, etc.).
 Arrastra la imagen/captura directamente a este editor — GitHub la sube
 y genera el enlace automáticamente._
 
-<!-- <img width="666" height="300" alt="image" src="https://github.com/user-attachments/assets/ab833a01-e4b5-4d97-9f31-e12ae00e3376" /> -->
+<!-- -->
 
 ## 6. Índice de entregables del proyecto
 

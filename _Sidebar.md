@@ -15,6 +15,7 @@
   - [[04c-Modelo-Ciclo-Vida]]
 - Paso 5: [[05a-Intro-Gestion-Riesgos]]
 - Paso 6:
+  - [[06-Tailoring-Formativo-Planificacion-Proyecto]]
   - [[06a-Intro-Estimacion]]
   - [[06b-Presupuesto-Curva-S]]
 - Paso 7:

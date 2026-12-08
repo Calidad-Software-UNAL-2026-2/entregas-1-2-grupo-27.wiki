@@ -1,8 +1,15 @@
 # Paso 2.5 — Requisitos de Interfaz
 
 _Interacciones con otros sistemas o servicios mencionados o inferidos
-(APIs, pasarelas de pago, servicios de notificación, etc.)._
+(APIs, pasarelas de pago, servicios de notificación, etc.). Conforme a
+`EXC-01`, estos servicios externos se documentan aquí como interfaces y
+no como actores en `02b-Actores`._
 
-| Sistema/Servicio externo | Tipo de interacción | Justificación/Origen |
-|---|---|---|
-| | | |
+| ID | Sistema/Servicio externo | Tipo de interacción | Justificación/Origen |
+|---|---|---|---|
+| RI-01 | Servicio externo de IA para evaluación de respuestas abiertas | Integración vía API externa: ProCertify envía las respuestas abiertas redactadas por el candidato junto con la respuesta esperada cargada por el organismo de certificación, y recibe el porcentaje de compatibilidad (aceptado cuando supera el 70 %) para apoyar la calificación automática | Explícito en `01` (§3 y §4) · `N-04`, `N-05`, `NI-24`, `NI-31` |
+| RI-02 | Agente externo de reconocimiento facial y de movimiento (sistema antifraude) | Integración vía API externa durante el examen: envío de capturas o flujo de video de la cámara del candidato (previa autorización) para detectar actividades sospechosas en el encuadre y validar las señales físicas solicitadas aleatoriamente cada 10 a 30 minutos; retorno de alertas y registros confidenciales para el control del examen (cierre automático al tercer evento) y posterior revisión de apelaciones | Explícito en `01` (§3, §4 y Funcionalidad adicional) · `N-03`, `NI-04`, `NI-11`, `NI-22`, `NI-29`, `NI-30` |
+| RI-03 | Pasarela de pagos externa | Integración vía API con un servicio externo de pagos (ProCertify no construye pasarela propia): procesa los pagos de los candidatos por certificaciones y material de estudio con costo, confirma el estado de cada transacción a la plataforma y gestiona la dispersión de lo recaudado a organismos de certificación e instituciones educativas descontando la comisión correspondiente | Explícito en `01` (§3 y §4) y `04b` · `N-08`, `NI-20`, `NI-21` |
+| RI-04 | Servicio de autenticación en dos factores (2FA) | Integración con servicio externo de verificación para el envío y validación de códigos temporales (mediante correo, SMS o aplicación autenticadora) como segundo factor al iniciar sesión | Explícito el requisito de 2FA en `01` (§6 Seguridad) · `N-01`, `N-04`, `NI-01`, `NI-41` |
+| RI-05 | Servicio de correo electrónico y notificaciones | Envío saliente de correos y avisos mediante un servicio externo de mensajería para confirmar registros y acreditación de organismos e instituciones, recordar fechas de exámenes programados, notificar publicación de resultados y certificados, y comunicar respuestas a solicitudes de soporte y apelaciones | Inferido de `01` (§4: programación de exámenes, resultados, soporte, apelaciones y validación de registros) · `N-01`, `N-04`, `NI-01`, `NI-02`, `NI-05`, `NI-06`, `NI-07`, `NI-26`, `NI-42` |
+| RI-06 | Cámara del dispositivo y APIs del navegador web (interfaz de hardware/cliente) | Interacción directa en el cliente web para solicitar permiso y capturar video de la cámara web o cámara frontal del candidato, así como detectar eventos de cambio de pestaña, pérdida de foco o cierre de ventana durante la presentación del examen | Explícito en `01` (§4, §5 y Funcionalidad adicional) · `N-01`, `N-03`, `NI-29`, `NI-30`, `NI-33` |

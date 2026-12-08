@@ -7,8 +7,8 @@
 | Objetivo General|Desarrollar una plataforma web integral, accesible, intuitiva y segura (“ProCertify”) que permita administrar exámenes de certificación digital adaptativos y emitir credenciales verificables de forma confiable|
 |Gestión de Actores|Implementar módulos diferenciados para candidatos, administradores, organismos de certificación, instituciones educativas y empresas verificadoras con flujos intuitivos (ej. máximo 5 clics para inscripción de candidatos y 3 clics para verificación empresarial)|
 |Evaluación Adaptativa e IA|Desarrollar un motor de exámenes con preguntas de opción múltiple (adaptativas según los fallos del candidato) y respuestas abiertas evaluadas automáticamente mediante una API de IA con un umbral mínimo de 70% de compatibilidad frente a una respuesta base| 
-|Supervisión y Antifraude|Incorporar mecanismos de control durante la prueba (bloqueo de cambio de pestaña/ventana, autoguardado cada 5 segundos, cierre automático y reconocimiento facial con gestos aleatorios cada 10–30 minutos con margen de falsos positivos menor al 3%)|
-|Verificación y Analitica|Generar certificados digitales con código QR único (con datos del titular, curso y fecha) consultables en la plataforma, junto con reportes de desempeño y soporte técnico/académico|
+|Supervisión y Antifraude|Incorporar mecanismos de control durante la prueba (bloqueo de cambio de pestaña/ventana, autoguardado cada 5 segundos, cierre automático y reconocimiento facial con gestos aleatorios cada 10–30 minutos) sin incrementar el tiempo de carga inicial del examen ni la transición entre preguntas en más de 300 ms|
+|Verificación y Analítica|Generar certificados digitales con código QR único (con datos del titular, curso y fecha) consultables en la plataforma, junto con reportes de desempeño y soporte técnico/académico|
 
 ## 2. Restricciones del proyecto
 
@@ -17,8 +17,8 @@
 |Gestión y Tiempo|El proyecto debe desarrollarse en un plazo máximo de 6 meses, entregando una versión beta funcional a los 3 meses para pruebas con usuarios selectos|
 |Tecnología y Arquitectura|El sistema debe construirse obligatoriamente bajo una arquitectura de microservicios, utilizando Java y Python en el backend, React en el frontend y una base de datos relacional (SQL)|
 |Operativa / Archivos|Los materiales educativos cargados por las instituciones no pueden superar un peso máximo de 100 MB por archivo (formatos como PDF, MP4, JPG, etc.)|
-|Calidad y Rendimiento|Los tiempos de carga de página no deben superar los 2 segundos en condiciones óptimas de red (velocidades de descarga mayores a 20 Mbps), garantizando una disponibilidad del 99.9% y cumplimiento de estándares internacionales de accesibilidad (WCAG)|
-|Seguridad y Confiabilidad|Uso obligatorio de cifrado de datos, autenticación de dos factores (2FA), mantenimiento de un MTBF (tiempo medio entre fallos) de al menos 1,000 horas y una tasa de falsos positivos inferior al 3% en la detección de fraude biométrico|
+|Calidad y Rendimiento|Los tiempos de carga de página no deben superar los 2 segundos en condiciones óptimas de red (velocidades de descarga mayores a 20 Mbps) —sin que el sistema antifraude incremente la carga inicial del examen ni la transición entre preguntas en más de 300 ms—, garantizando una disponibilidad del 99.9% y cumplimiento de estándares internacionales de accesibilidad (WCAG)|
+|Seguridad y Confiabilidad|Uso obligatorio de cifrado de datos, autenticación de dos factores (2FA) y mantenimiento de un MTBF (tiempo medio entre fallos) de al menos 1,000 horas|
 
 
 ## 3. Qué entra en el alcance
@@ -31,7 +31,9 @@
 
 -Supervisión activa (Proctoring): Bloqueo de navegación fuera de la ventana del examen y monitoreo por cámara web con reconocimiento facial y validación de gestos físicos aleatorios.
 
--Analítica, soporte y medición de calidad: Panel administrativo de reportes, módulo de soporte (dudas técnicas/académicas y quejas) y encuesta automática de satisfacción (escala 1 a 5) tras 2 horas de uso en plataforma.
+-Analítica, soporte y medición de calidad: Panel administrativo de reportes, módulo de soporte (dudas técnicas/académicas y quejas) y encuesta automática de satisfacción (escala 1 a 5) tras 1 hora de uso en plataforma.
+
+-Integración de pagos mediante servicio externo: Conexión con una pasarela de pagos externa para gestionar el cobro de certificaciones y material de estudio con costo a los candidatos, así como la dispersión de lo recaudado a organismos de certificación e instituciones educativas descontando la comisión de la plataforma.
 
 
 ## 4. Qué NO entra en el alcance
@@ -42,7 +44,7 @@
 
 -Creación de contenido académico propio: El equipo de desarrollo de ProCertify no redacta ni produce los cursos, materiales de estudio ni bancos de preguntas (esto es responsabilidad exclusiva de las instituciones educativas y organismos certificadores).
 
--Pasarelas de pago o facturación compleja: No se contempla la gestión financiera, cobros de matrículas o emisión de facturación electrónica dentro de los requisitos definidos.
+-Desarrollo propio de pasarela de pagos ni facturación compleja: ProCertify no construirá ni operará una pasarela de pagos propia (el procesamiento de pagos se delegará a un servicio externo especializado) ni contempla módulos de contabilidad o emisión de facturación electrónica.
 EDT/WBS
 
 

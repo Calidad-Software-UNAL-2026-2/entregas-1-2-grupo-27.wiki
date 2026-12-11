@@ -57,6 +57,7 @@ EDT/WBS
 _Herramienta libre (diagrams.net, PowerPoint, Excel, a mano, etc.).
 Arrastra la imagen/captura directamente a este editor — GitHub la sube
 y genera el enlace automáticamente._
+<img width="782" height="592" alt="diagrama" src="https://github.com/user-attachments/assets/0a8b8af1-84bd-40fe-855f-d1e4cb4aba5e" />
 
 <!-- -->
 

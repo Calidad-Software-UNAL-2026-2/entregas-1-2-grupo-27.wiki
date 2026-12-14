@@ -4,7 +4,7 @@
 
 Esta página es el lugar donde se caracteriza el **mapa de procesos completo** del proyecto: procesos **estratégicos**, **de apoyo** y **clave/misionales**.
 
-El workflow de GitHub Actions (`.github/workflows/mapa-procesos-*.yml`), que genera `docs/mapa-procesos.md`, **solo representa los procesos clave/misionales** — es decir, los procesos técnicos del ciclo de vida del software (p. ej. Requisitos, Diseño, Implementación, Testing). Los procesos estratégicos y de apoyo **no se representan ahí**: se caracterizan únicamente en esta página.
+El workflow de GitHub Actions (`.github/workflows/mapa-procesos-*.yml`), que genera [docs/mapa-procesos.md](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-27/blob/main/docs/mapa-procesos.md), **solo representa los procesos clave/misionales** — es decir, los procesos técnicos del ciclo de vida del software (p. ej. Requisitos, Diseño, Implementación, Testing). Los procesos estratégicos y de apoyo **no se representan ahí**: se caracterizan únicamente en esta página.
 
 En resumen:
 
@@ -12,7 +12,7 @@ En resumen:
 |---|---|
 | Estratégico | Solo aquí |
 | De apoyo | Solo aquí |
-| Clave / misional | Aquí **y** en `docs/mapa-procesos.md` (vía el workflow de Actions) |
+| Clave / misional | Aquí **y** en [docs/mapa-procesos.md](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-27/blob/main/docs/mapa-procesos.md) (vía el workflow de Actions) |
 
 ## 2. Selección y tailoring de procesos
 
@@ -127,13 +127,13 @@ De los procesos de ciclo de vida de la **ISO/IEC/IEEE 12207:2017** se selecciona
 
 ### 3.3 Procesos clave / misionales
 
-> Estos procesos también se representan en `docs/mapa-procesos.md`, generado con el workflow de GitHub Actions. El orden y la relación entre ellos se definen en `04c-Modelo-Ciclo-Vida`.
+> Estos procesos también se representan en [docs/mapa-procesos.md](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-27/blob/main/docs/mapa-procesos.md), generado con el workflow de GitHub Actions. El orden y la relación entre ellos se definen en `04c-Modelo-Ciclo-Vida`.
 
 ### Proceso: 6.4.2 Definición de necesidades y requisitos de los interesados
 
 - **Tipo:** Clave
 - **Justificación de la selección:** es el origen de todo lo que se construye y el contenido del Paso 2. En ProCertify también absorbe la especificación de requisitos del software (6.4.3), porque los `[RF]` y `[RNF]` se redactan directamente como requisitos del software.
-- **Entradas:** modelo verbal extendido (`01`), actores (`02b`), indicaciones del profesor (`EXC-01`).
+- **Entradas:** modelo verbal extendido (`01`), actores (`02b`), indicación del docente de modelar los servicios externos como interfaces y no como actores.
 - **Actividades:** identificar a los interesados; definir las necesidades de negocio (`N-01` a `N-08`) y de los interesados (`NI-XX`); transformarlas en requisitos funcionales (historias de usuario con criterios de aceptación) y no funcionales (con métrica y umbral); definir los requisitos de interfaz; establecer la línea base.
 - **Salidas:** páginas `02b` a `02e`, issues `[MOD]`, `[RF]` y `[RNF]`, vista *Registro de Requisitos*, línea base de requisitos.
 - **Recursos:** formularios de issues del repositorio, GitHub Project, los 4 integrantes, el docente como representante del cliente.

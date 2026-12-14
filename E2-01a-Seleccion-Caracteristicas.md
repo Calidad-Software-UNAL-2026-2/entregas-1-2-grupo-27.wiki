@@ -1,43 +1,85 @@
 # Entrega 2 · Paso 1a — Selección de características de calidad de producto
 
-> **Tipo de documento:** página de trabajo del equipo. Complete la tabla de la sección 1 en esta misma página. La caracterización y las medidas de cada característica seleccionada **no** van aquí: se registran como issues `[CAR-XX]` y `[MED-XX]` (sección 2).
+> **Marco normativo:** modelo de calidad de producto de la **ISO/IEC 25010:2011** (ocho características) y catálogo de medidas de la **ISO/IEC 25023:2016**. Como el sistema todavía no está construido, este plan define qué se medirá, con qué procedimiento, en qué momento y bajo qué umbral aceptable durante la verificación (`6.4.9`) y la validación (`6.4.11`).
 
 ---
 
 ## 1. Selección (ISO/IEC 25010:2011)
 
-Seleccione **como mínimo tres (3)** de las ocho características, teniendo en cuenta los RNF de la Entrega 1, el modelo verbal y su extensión. Justifique por qué se **incluye** cada característica seleccionada y por qué se **excluye** cada una de las restantes. Cuando la justificación se apoye en un RNF, escriba su número precedido de `#`.
+Se seleccionaron **cuatro (4) características** de las ocho que define la norma: **Eficiencia de desempeño**, **Fiabilidad**, **Seguridad** y **Usabilidad**. La selección cubre los atributos no funcionales con mayor peso técnico y de negocio en ProCertify —rendimiento del examen con monitoreo antifraude, continuidad y recuperación ante fallas, protección de datos biométricos y credenciales, accesibilidad WCAG 2.1 AA y operabilidad de la verificación empresarial— y deja las cuatro características restantes excluidas del plan de medición 25023 sin anular las obligaciones que ya hacen parte de la línea base de la Entrega 1.
 
 | Característica | ¿Se incluye? (Sí / No) | Justificación | Issue `[CAR-XX]` |
 |---|---|---|---|
-| Adecuación funcional | | | |
-| Eficiencia de desempeño | | | |
-| Compatibilidad | | | |
-| Usabilidad | | | |
-| Fiabilidad | | | |
-| Seguridad | | | |
-| Mantenibilidad | | | |
-| Portabilidad | | | |
+| Adecuación funcional | No | Ninguno de los 18 RNF de la Entrega 1 exige una métrica no funcional específica de adecuación funcional: la completitud y corrección de los flujos de ProCertify (registro, examen adaptativo, antifraude, calificación con IA > 70 %, certificados con QR, apelaciones y pagos) ya están detalladas con criterios de aceptación verificables en los 36 requisitos funcionales (`#12`–`#22`, `#35`–`#42`, `#45`–`#49`, `#51`–`#62`) y gobiernan los criterios contractuales de la beta (≥ 70 % de historias de usuario en el mes 3) y de la versión final (100 % en el mes 6). Excluirla de este plan no le resta prioridad: se comprueba directamente mediante pruebas funcionales en `6.4.9 Verificación` y `6.4.11 Validación`. | — |
+| Eficiencia de desempeño | Sí | Cuatro RNF dependen de la capacidad de respuesta y de carga de la plataforma: carga de página `<= 2 s` en condiciones óptimas de red (`#23 [RNF-01]`), escalabilidad bajo usuarios concurrentes manteniendo `<= 2 s` y errores de servidor `< 1 %` (`#24 [RNF-02]`, riesgo `#79 [RSG-03]`), rechazo en `< 2 s` de archivos de material de estudio `>= 100 MB` (`#50 [RNF-15]`) y el requisito de calidad propio del equipo que limita a `<= 300 ms` la sobrecarga del monitoreo antifraude en carga inicial y transición entre preguntas (`#63 [RNF-16]`, riesgo `#69 [RSG-08]`). Si el envío de video o un pico de exámenes ralentiza el examen, se degrada la equidad de la evaluación (`NI-04`). | `#107 [CAR-01]` |
+| Compatibilidad | No | En la ISO/IEC 25010:2011 esta característica abarca *coexistencia* e *interoperabilidad* con otros sistemas (el funcionamiento en distintos navegadores y dispositivos de `#33 [RNF-11]` corresponde en realidad a *Portabilidad › Adaptabilidad*). ProCertify intercambia datos con cinco servicios externos (`RI-01` a `RI-05`), pero la línea base de la Entrega 1 no fijó metas numéricas de producto para interoperabilidad ni coexistencia; los riesgos de integración con esos proveedores (`#80 [RSG-04]`, `#66 [RSG-01]`, `#76 [RSG-07]`, `#74 [RSG-15]`) se controlan a nivel de proceso en `6.4.8 Integración` y `6.1.1 Adquisición` (KPI del Paso 3 y pruebas de integración contra la especificación de la interfaz en CI del Paso 5). Las interfaces de `02e-Requisitos-Interfaz` siguen vigentes como obligación técnica de la Entrega 1. | — |
+| Usabilidad | Sí | Concentra el mayor número de requisitos no funcionales del proyecto. Mientras `#29 [RNF-07]` (SUS `>= 80`), `#30 [RNF-08]` (tasa de éxito `> 80 %`) y `#31 [RNF-09]` (`>= 85 %` en 4 o 5 estrellas tras 1 hora) miden el efecto sobre el usuario real, el Paso 2 (`E2-02a-Calidad-En-Uso`) operacionaliza solo `#29` y `#30`; `#31` mantiene su encuesta contractual separada (véase §2.1). Además, existen dos requisitos estrictamente de producto que la calidad en uso no reemplaza ni demuestra por sí sola: la conformidad con WCAG 2.1 nivel AA con equivalentes textuales para instrucciones sonoras y gestos antifraude (`#32 [RNF-10]`, riesgo `#73 [RSG-13]`) y la operabilidad directa de la verificación empresarial en máximo 3 clics (`#43 [RNF-13]`). Incluirla además enlaza de forma directa los resultados del Paso 1 con el Paso 2. | `#116 [CAR-04]` |
+| Fiabilidad | Sí | Un examen virtual con temporizador que cae o pierde respuestas afecta directamente la transparencia de la certificación (`N-03`, `N-04`). Tres RNF exigen control cuantitativo: disponibilidad mensual `>= 99,9 %` excluyendo mantenimientos programados (`#25 [RNF-03]`), `MTBF >= 1000 h` y promedio de recuperación inferior a 43 minutos por incidente (`#26 [RNF-04]`, umbral operativo del equipo explicado en `#112 [MED-04]`) y pérdida máxima de 5 segundos de respuestas ante caída de red o fallo técnico mediante el autoguardado (`#65 [RNF-18]`, riesgo `#68 [RSG-06]`). | `#110 [CAR-02]` |
+| Seguridad | Sí | La plataforma procesa datos biométricos sensibles (cámara y registros antifraude sujetos a la Ley 1581 de 2012), pagos y credenciales que terceros verifican en procesos de contratación (`N-02`, `N-03`). La sustentan cuatro RNF: cifrado en tránsito bajo TLS 1.3 (`#27 [RNF-05]`), autenticación en dos factores 2FA en el 100 % de los accesos (`#28 [RNF-06]`), unicidad e integridad de códigos alfanuméricos y QR de certificados (`#44 [RNF-14]`) y control de acceso con bitácora sobre imágenes y registros antifraude (`#64 [RNF-17]`, riesgo `#71 [RSG-09]`). Además, el modelo permitió descubrir una necesidad implícita no cubierta en la Entrega 1: el **no repudio** de las evidencias antifraude y del envío del examen ante apelaciones mediante firma digital del servidor verificable y fecha registrada para eventos de sesiones autenticadas (`#17 [RF-06]`, `#19 [RF-08]`; alcance probatorio declarado en `#115 [MED-06]`). | `#113 [CAR-03]` |
+| Mantenibilidad | No | Aunque la Entrega 1 incluye `#34 [RNF-12]` (complejidad ciclomática `<= 12` y documentación técnica actualizada, umbral fijado por el equipo), en un contrato de 6 meses el cliente prioriza la operación ágil, confiable, segura y accesible del servicio para sus usuarios. Además, la excepción `EXC-01` limita los puntos de vista de los objetivos GQM a los cinco actores directos de `02b-Actores` (excluyendo al equipo de desarrollo). Por eso no se prioriza como característica 25023 del plan de producto; `#34 [RNF-12]` continúa como obligación contractual de la Entrega 1 y se controla mediante análisis estático y revisión por pares dentro de `6.4.9 Verificación`. | — |
+| Portabilidad | No | Bajo la ISO/IEC 25010:2011, `#33 [RNF-11]` (funcionamiento en versiones estables de Chromium, Firefox y Safari sobre dispositivos con requisitos mínimos de hardware, asociado al riesgo `#70 [RSG-12]`) pertenece a *Portabilidad › Adaptabilidad*, aunque en el formulario de la Entrega 1 se registró bajo «Compatibilidad». También se relaciona con la futura incorporación de otros formatos de examen (`NI-34`, `N-06`). Se excluye del plan de medición 25023 porque ProCertify es una aplicación web desplegada en la nube —sin instalación local en el cliente ni migraciones de plataforma previstas dentro del alcance de 6 meses—; `#33 [RNF-11]` sigue vigente como obligación de la Entrega 1 y se valida con pruebas en matriz de navegadores durante `6.4.9 Verificación`. | — |
 
-> **Nota sobre los nombres de la Entrega 1:** el formulario de RNF no usaba exactamente los nombres de la norma. Ubique cada RNF en la característica de la ISO/IEC 25010:2011 que corresponda.
+> **Aclaración sobre la reubicación de RNF de la Entrega 1:** el formulario de RNF de la Entrega 1 usaba etiquetas amplias que no coincidían exactamente con la ISO/IEC 25010:2011. Al mapearlos a la norma: `#29 [RNF-07]`, `#30 [RNF-08]` y `#31 [RNF-09]` (rotulados como «Usabilidad») corresponden a **Calidad en uso**; `#29` y `#30` se miden en el Paso 2 (`E2-02a-Calidad-En-Uso`) y `#31` mantiene su encuesta contractual separada (§2.1), mientras `#32 [RNF-10]` y `#43 [RNF-13]` permanecen en **Usabilidad** de producto (`#116 [CAR-04]`); y `#33 [RNF-11]` (rotulado como «Compatibilidad») se ubica en **Portabilidad › Adaptabilidad**.
 
-## 2. Caracterización y medidas (en Issues)
+---
 
-Por cada característica incluida:
+## 2. Resumen del plan de medición de producto (Issues `[CAR-XX]` y `[MED-XX]`)
 
-1. Cree un issue con el formulario **Característica de calidad** (`[CAR-XX]`): definición adaptada al dominio y necesidades o RNF que la motivan. Asigne al integrante responsable.
-2. Cree **como mínimo dos (2)** medidas de la ISO/IEC 25023:2016 con el formulario **Medida de calidad de producto** (`[MED-XX] <Subcaracterística>: <nombre de la medida>`). Se recomienda que sean de subcaracterísticas distintas, aunque no es obligatorio.
-3. Asocie cada medida a su característica como **sub-issue**. Se hace desde la medida, después de crearla: abra el issue `[MED-XX]` → en el panel derecho, **Relationships** → **Add parent** → busque el issue `[CAR-XX]` y selecciónelo.
-4. Agregue a cada medida el label `origen:rnf` o `origen:implicita`.
+La caracterización completa de cada característica seleccionada y el detalle operativo de cada medida (objetivo GQM con plantilla de Basili desde el punto de vista de un actor directo de `EXC-01`, pregunta adaptada, fórmula, datos, herramienta, momento, escala y justificación de umbral) se registran en GitHub Issues mediante relación Padre–Hijo (`[CAR-XX]` → `[MED-XX]`). Cada integrante del equipo lidera una característica y sus dos medidas, con revisión cruzada entre pares distintos.
 
-Mínimo esperado: **3 características y 6 medidas en total**. Las necesidades implícitas **no modifican** la línea base de requisitos de la Entrega 1: se registran como tales (con el label `origen:implicita`) y muestran qué faltó en el levantamiento de requisitos.
+| Característica (`[CAR-XX]`) | Subcaracterística (25010:2011) | Medida (`[MED-XX]`) | Código 25023:2016 | Actor (punto de vista, `EXC-01`) | Umbral | Origen | Responsable / Revisor |
+|---|---|---|---|---|---|---|---|
+| `#107 [CAR-01]` Eficiencia de desempeño | Comportamiento temporal | `#108 [MED-01]` Tiempo medio de respuesta del examen con antifraude | `PTb-1-G` | Candidato | `< 2,0 s` (sobrecarga antifraude `<= 300 ms`) | `#23`, `#63` (`origen:rnf`) | `@saandrader19` / `@pdanna632` |
+| `#107 [CAR-01]` Eficiencia de desempeño | Capacidad | `#109 [MED-02]` Capacidad de usuarios concurrentes en exámenes | `PCa-2-G` | Administrador | En M4, `>= 500` usuarios concurrentes en cada una de 5 repeticiones (`p95 <= 2 s`, 5xx `< 1 %`). En M3, concurrencia del Plan de Beta. | `#24` (`origen:rnf`) | `@saandrader19` / `@pdanna632` |
+| `#110 [CAR-02]` Fiabilidad | Disponibilidad | `#111 [MED-03]` Disponibilidad mensual del servicio | `RAv-1-G` | Candidato | `>= 99,9 %` mensual (sin mant. programados) | `#25` (`origen:rnf`) | `@jangelz-unal` / `@saandrader19` |
+| `#110 [CAR-02]` Fiabilidad | Recuperabilidad | `#112 [MED-04]` Tiempo medio de recuperación ante fallos (MTTR) | `RRe-1-G` | Administrador | Promedio de recuperación inferior a 43 minutos por incidente (umbral del equipo) | `#26` (`origen:rnf`) | `@jangelz-unal` / `@saandrader19` |
+| `#113 [CAR-03]` Seguridad | Confidencialidad | `#114 [MED-05]` Control de acceso a registros antifraude | `SCo-1-G` | Candidato | `100 %` de ítems confidenciales protegidos (`X = 1 − A/B`, `A = 0`; + bitácora) | `#64` (`origen:rnf`) | `@sgutierrezbe` / `@jangelz-unal` |
+| `#113 [CAR-03]` Seguridad | No repudio | `#115 [MED-06]` Firma digital de servidor en evidencias antifraude y envío de examen | `SNo-1-G` | Organismo de certificación | `100 %` de eventos críticos con firma digital del servidor verificable y fecha registrada (`X = A/B`) | Necesidad implícita (`origen:implicita`) | `@sgutierrezbe` / `@jangelz-unal` |
+| `#116 [CAR-04]` Usabilidad | Accesibilidad | `#117 [MED-07]` Funciones web utilizables por usuarios con discapacidad (WCAG 2.1 AA) | `UAc-1-G` | Candidato | `100 %` de funciones web utilizables (`X = A/B`; auditoría WCAG 2.1 AA + texto en alertas) | `#32` (`origen:rnf`) | `@pdanna632` / `@sgutierrezbe` |
+| `#116 [CAR-04]` Usabilidad | Operabilidad | `#118 [MED-08]` Consistencia operativa del flujo directo de verificación | `UOp-1-G` | Empresa externa | `100 %` de las 10 variantes resueltas en `<= 3` clics con resultado esperado (`X = A/B`) | `#43` (`origen:rnf`) | `@pdanna632` / `@sgutierrezbe` |
+
+### 2.1 Trazabilidad de RNF y límites de cobertura
+
+El plan incluye **4 CAR y 8 MED**. Un RNF que motiva una CAR no queda medido por el solo hecho de citarlo. La tabla distingue la operacionalización del plan de medición de producto y las comprobaciones complementarias de `6.4.9` en [[07d-Proceso-Verificacion]], §5; todas son **planificadas**, sin resultados de ejecución. Los controles de §5 no crean MED adicionales ni modifican la línea base contractual.
+
+| RNF de origen | CAR / ruta de comprobación | Cobertura y momento previsto |
+|---|---|---|
+| `#23 [RNF-01]` | `#107 [CAR-01]` → `#108 [MED-01]` | **Parcial:** carga inicial y transiciones del examen en red > 20 Mbps, media y p95 < 2 s. Las demás páginas y actores se verifican con el límite contractual <= 2 s en `07d` §5, antes de beta y final. |
+| `#24 [RNF-02]` | `#107 [CAR-01]` → `#109 [MED-02]` | Capacidad media de 5 repeticiones con p95 <= 2 s y 5xx < 1 %, semanas 11–12 y 21–22. Se contrasta con el volumen acordado en el Plan de Beta (M3) y con el umbral de 500 usuarios concurrentes de aceptación final (M4). |
+| `#25 [RNF-03]` | `#110 [CAR-02]` → `#111 [MED-03]` | Disponibilidad mensual >= 99,9 %, excluyendo mantenimiento programado; el proveedor configura el monitoreo y mide desde la beta hasta M4. El cliente continúa el seguimiento mensual en operación. Una ventana corta solo acredita el periodo observado. |
+| `#26 [RNF-04]` | `#110 [CAR-02]` → `#112 [MED-04]` + `07d` §5 | **Parcial:** MED-04 exige un promedio de recuperación inferior a 43 minutos por incidente. El proveedor lo comprueba con simulacros antes de M4. **MTBF >= 1000 h queda fuera del plan de MED** y requiere horas operativas/fallos naturales en `6.4.9`; los fallos inyectados de recuperación no demuestran MTBF. |
+| `#27 [RNF-05]` | `#113 [CAR-03]` → `07d` §5 | **Sin MED:** TLS 1.3 en el 100 % de comunicaciones sensibles, verificación de negociación y configuración en ambos incrementos. MED-05/06 no miden TLS. |
+| `#28 [RNF-06]` | `#113 [CAR-03]` → `07d` §5 | **Sin MED:** segundo factor en el 100 % de los inicios de sesión protegidos y rechazo de omisiones/reutilizaciones; ambos incrementos. La firma de MED-06 no demuestra cobertura 2FA. |
+| `#29 [RNF-07]` | Calidad en uso → [[E2-02a-Calidad-En-Uso]] | Fuera de las ocho MED: promedio SUS >= 80 en ESC-03, beta y aceptación final; el escenario no demuestra por sí solo todos los perfiles. |
+| `#30 [RNF-08]` | Calidad en uso → [[E2-02a-Calidad-En-Uso]] | Fuera de las ocho MED: éxito > 80 % en ESC-01, beta y final; cobertura acotada al escenario declarado. |
+| `#31 [RNF-09]` | Fuera del plan de MED y de la medida SUS del Paso 2 | SUS **no sustituye** la encuesta de estrellas. En `07d` §5 se comprueba el registro de `#15 [RF-04]`; en `6.4.11` se recogerán valoraciones tras 1 h y se contrastará >= 85 % con 4 o 5 estrellas, por perfil, en beta/final. Sin respuestas suficientes queda pendiente, no cumplido. |
+| `#32 [RNF-10]` | `#116 [CAR-04]` → `#117 [MED-07]` | Proporción de funciones utilizables con WCAG 2.1 AA y texto para instrucciones sonoras/gestos; 100 %, semanas 11–12 y 21–22. |
+| `#33 [RNF-11]` | Portabilidad excluida → `07d` §5 | **Sin MED:** matriz de versiones estables de Chromium, Firefox y Safari con hardware mínimo, cámara y flujos aplicables; beta/final. |
+| `#34 [RNF-12]` | Mantenibilidad excluida → `07d` §5 | **Sin MED:** análisis estático de complejidad <= 12 y revisión de documentación técnica vigente por versión; beta/final. |
+| `#43 [RNF-13]` | `#116 [CAR-04]` → `#118 [MED-08]` | 10 variantes de verificación, 100 % con resultado esperado en <= 3 clics, semanas 11–12 y 21–22. |
+| `#44 [RNF-14]` | `#113 [CAR-03]` → `07d` §5 | **Sin MED:** cero colisiones, códigos no secuenciales e impredecibles y rechazo de alterados/inexistentes; beta/final. Las variantes de MED-08 apoyan el flujo, pero no prueban toda la unicidad/integridad. |
+| `#50 [RNF-15]` | `#107 [CAR-01]` → `07d` §5 | **Sin MED:** aceptar < 100 MB y rechazar >= 100 MB en < 2 s antes de completar transferencia, en `#102 [ACT-20]`, Inc. 2. MED-01 mide el examen, no la carga de material. |
+| `#63 [RNF-16]` | `#107 [CAR-01]` → `#108 [MED-01]` | Comparación con/sin antifraude: sobrecarga media <= 300 ms y total < 2 s; se reporta p95. Ambos incrementos; el promedio no certifica cada transición individual. |
+| `#64 [RNF-17]` | `#113 [CAR-03]` → `#114 [MED-05]` | 100 % de ítems confidenciales protegidos ante la matriz de perfiles y control complementario de bitácora del 100 % de accesos; MOD-05 en beta, MOD-09 y regresión en final. |
+| `#65 [RNF-18]` | `#110 [CAR-02]` → `07d` §5 | **Sin MED:** pérdida <= 5 s de trabajo en el 100 % de desconexiones/cierres simulados, ambos incrementos. Disponibilidad y MTTR no miden pérdida de respuestas. |
+
+`#115 [MED-06]` cubre la **necesidad implícita** de firma digital del servidor verificable y fecha registrada; no operacionaliza por sustitución `#27`, `#28` ni `#44`. Los límites de muestra y controles pendientes se conservarán en la matriz de verificación y en el PMP; ninguna referencia global a las ocho MED acredita todos los RNF.
+
+### Registro operativo en GitHub Issues
+
+Por cada característica incluida se ejecuta el siguiente flujo:
+
+1. Crear el issue padre con el formulario **Característica de calidad** (`[CAR-XX]`, label `tipo:caracteristica-calidad`) y asignar al integrante responsable.
+2. Crear las dos medidas con el formulario **Medida de calidad de producto** (`[MED-XX] <Subcaracterística>: <nombre de la medida>`, label `tipo:medida-producto`).
+3. Asociar cada medida como **sub-issue** de su característica desde el panel derecho (**Relationships** → **Add parent** → seleccionar `[CAR-XX]`).
+4. Añadir el label de origen correspondiente: `origen:rnf` (siete medidas) u `origen:implicita` (`#115 [MED-06]`). La necesidad implícita no altera la línea base de requisitos de la Entrega 1; documenta una brecha detectada al aplicar ISO/IEC 25010:2011.
+
+---
 
 ## 3. Vista "Plan de Medición" del Project
 
-El equipo docente ya agregó al Project del equipo la vista **Plan de Medición** (una tabla filtrada por `label:"tipo:medida-producto"`, con la columna *Labels* visible). Falta un ajuste que debe hacer el equipo, **una sola vez**:
+La vista **Plan de Medición** del GitHub Project del equipo (`Calidad-Software-UNAL-2026-2/22`) filtra por `label:"tipo:medida-producto"` y muestra la columna *Labels*. Una vez creados los issues, se verifica una sola vez la configuración de agrupación:
 
-1. Abra el Project del equipo y seleccione la pestaña **Plan de Medición**.
-2. Abra el menú de la vista (la flecha junto al nombre de la pestaña) → **Group by** → **Parent issue**.
-3. Pulse **Save** para guardar la vista.
-
-Así se ven todas las medidas agrupadas bajo su característica, y se distingue a simple vista cuáles provienen de un RNF y cuáles son necesidades implícitas. Una medida que aparece en el grupo *No Parent issue* aún no se ha asociado a su característica.
+1. Abrir el Project del equipo y seleccionar la pestaña **Plan de Medición**.
+2. Abrir el menú de la vista → **Group by** → **Parent issue**.
+3. Pulsar **Save** para guardar la vista y confirmar que ninguna medida quede en *No Parent issue*.

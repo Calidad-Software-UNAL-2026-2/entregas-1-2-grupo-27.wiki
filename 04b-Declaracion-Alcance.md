@@ -5,9 +5,9 @@
 | Objetivo | Descripción |
 | -------- | ----------- |
 | Objetivo General|Desarrollar una plataforma web integral, accesible, intuitiva y segura (“ProCertify”) que permita administrar exámenes de certificación digital adaptativos y emitir credenciales verificables de forma confiable|
-|Gestión de Actores|Implementar módulos diferenciados para candidatos, administradores, organismos de certificación, instituciones educativas y empresas verificadoras con flujos intuitivos (ej. máximo 5 clics para inscripción de candidatos y 3 clics para verificación empresarial)|
+|Gestión de Actores|Implementar módulos diferenciados para candidatos, administradores, organismos de certificación, instituciones educativas y empresas verificadoras con flujos intuitivos (hasta 3 clics para la verificación empresarial)|
 |Evaluación Adaptativa e IA|Desarrollar un motor de exámenes con preguntas de opción múltiple (adaptativas según los fallos del candidato) y respuestas abiertas evaluadas automáticamente mediante una API de IA con un umbral mínimo de 70% de compatibilidad frente a una respuesta base| 
-|Supervisión y Antifraude|Incorporar mecanismos de control durante la prueba (bloqueo de cambio de pestaña/ventana, autoguardado cada 5 segundos, cierre automático y reconocimiento facial con gestos aleatorios cada 10–30 minutos) sin incrementar el tiempo de carga inicial del examen ni la transición entre preguntas en más de 300 ms|
+|Supervisión y Antifraude|Incorporar mecanismos de control durante la prueba (pantalla completa según la capacidad del navegador, advertencia al intentar cerrar la pestaña o ventana, registro de cada pérdida de foco, autoguardado cada 5 segundos, cierre automático y reconocimiento facial con gestos aleatorios cada 10–30 minutos) sin incrementar el tiempo de carga inicial del examen ni la transición entre preguntas en más de 300 ms|
 |Verificación y Analítica|Generar certificados digitales con código QR único (con datos del titular, curso y fecha) consultables en la plataforma, junto con reportes de desempeño y soporte técnico/académico|
 
 ## 2. Restricciones del proyecto
@@ -16,35 +16,35 @@
 | ---- | ----------- |
 |Gestión y Tiempo|El proyecto debe desarrollarse en un plazo máximo de 6 meses, entregando una versión beta funcional a los 3 meses para pruebas con usuarios selectos|
 |Tecnología y Arquitectura|El sistema debe construirse obligatoriamente bajo una arquitectura de microservicios, utilizando Java y Python en el backend, React en el frontend y una base de datos relacional (SQL)|
-|Operativa / Archivos|Los materiales educativos cargados por las instituciones no pueden superar un peso máximo de 100 MB por archivo (formatos como PDF, MP4, JPG, etc.)|
-|Calidad y Rendimiento|Los tiempos de carga de página no deben superar los 2 segundos en condiciones óptimas de red (velocidades de descarga mayores a 20 Mbps) —sin que el sistema antifraude incremente la carga inicial del examen ni la transición entre preguntas en más de 300 ms—, garantizando una disponibilidad del 99.9% y cumplimiento de estándares internacionales de accesibilidad (WCAG)|
-|Seguridad y Confiabilidad|Uso obligatorio de cifrado de datos, autenticación de dos factores (2FA) y mantenimiento de un MTBF (tiempo medio entre fallos) de al menos 1,000 horas|
+|Operativa / Archivos|Los materiales educativos cargados por las instituciones deben tener un tamaño estrictamente menor de 100 MB por archivo (formatos como PDF, MP4, JPG, etc.)|
+|Calidad y Rendimiento|Los tiempos de carga de página no deben superar los 2 segundos en condiciones óptimas de red (velocidades de descarga mayores a 20 Mbps) —sin que el sistema antifraude incremente la carga inicial del examen ni la transición entre preguntas en más de 300 ms—, garantizando una disponibilidad del 99.9% y cumplimiento de WCAG 2.1 nivel AA|
+|Seguridad y Confiabilidad|Uso obligatorio de cifrado de datos, autenticación de dos factores (2FA) en cuentas protegidas y mantenimiento de un MTBF (tiempo medio entre fallos) de al menos 1,000 horas|
 
 
 ## 3. Qué entra en el alcance
 
--Ciclo completo de certificación: Registro de candidatos, programación de exámenes, presentación de pruebas en línea y emisión automatizada de certificados digitales con validación por código QR.
+- Ciclo completo de certificación: Registro de candidatos, programación de exámenes, presentación de pruebas en línea y emisión automatizada de certificados digitales con validación por código QR.
 
--Gestión de contenidos y pruebas: Creación/publicación de exámenes por organismos certificadores y carga de material de estudio (menor a 100 MB) por instituciones educativas.
+- Gestión de contenidos y pruebas: Creación/publicación de exámenes por organismos certificadores y carga de material de estudio (menor a 100 MB) por instituciones educativas.
 
--Motor inteligente y resiliencia: Lógica adaptativa en preguntas cerradas, calificación asistida por API de IA para preguntas abiertas, temporizador con cierre automático y autoguardado cada 5 segundos ante fallos de red.
+- Motor inteligente y resiliencia: Lógica adaptativa en preguntas cerradas, calificación asistida por API de IA para preguntas abiertas, temporizador con cierre automático y autoguardado cada 5 segundos ante fallos de red.
 
--Supervisión activa (Proctoring): Bloqueo de navegación fuera de la ventana del examen y monitoreo por cámara web con reconocimiento facial y validación de gestos físicos aleatorios.
+- Supervisión activa antifraude mediante pantalla completa cuando el navegador lo permita, advertencia al intentar cerrar la pestaña o ventana, registro de cada pérdida de foco y monitoreo por cámara web con reconocimiento facial y validación de gestos físicos aleatorios.
 
--Analítica, soporte y medición de calidad: Panel administrativo de reportes, módulo de soporte (dudas técnicas/académicas y quejas) y encuesta automática de satisfacción (escala 1 a 5) tras 1 hora de uso en plataforma.
+- Analítica, soporte y medición de calidad: Panel administrativo de reportes, módulo de soporte (dudas técnicas/académicas y quejas) y encuesta automática de satisfacción (escala 1 a 5) tras 1 hora de uso en plataforma.
 
--Integración de pagos mediante servicio externo: Conexión con una pasarela de pagos externa para gestionar el cobro de certificaciones y material de estudio con costo a los candidatos, así como la dispersión de lo recaudado a organismos de certificación e instituciones educativas descontando la comisión de la plataforma.
+- Integración de pagos mediante servicio externo: Conexión con una pasarela de pagos externa para gestionar el cobro de certificaciones y material de estudio con costo a los candidatos, así como la dispersión de lo recaudado a organismos de certificación e instituciones educativas descontando la comisión de la plataforma.
 
 
 ## 4. Qué NO entra en el alcance
 
--Exámenes presenciales o físicos: Administración, logística o digitalización de pruebas realizadas en papel o centros físicos.
+- Exámenes presenciales o físicos: Administración, logística o digitalización de pruebas realizadas en papel o centros físicos.
 
--Aplicaciones móviles nativas: Desarrollo de apps dedicadas para iOS o Android (el alcance se limita a una plataforma web compatible con distintos navegadores y dispositivos).
+- Aplicaciones móviles nativas: Desarrollo de apps dedicadas para iOS o Android (el alcance se limita a una plataforma web compatible con distintos navegadores y dispositivos).
 
--Creación de contenido académico propio: El equipo de desarrollo de ProCertify no redacta ni produce los cursos, materiales de estudio ni bancos de preguntas (esto es responsabilidad exclusiva de las instituciones educativas y organismos certificadores).
+- Creación de contenido académico propio: El equipo de desarrollo de ProCertify no redacta ni produce los cursos, materiales de estudio ni bancos de preguntas (esto es responsabilidad exclusiva de las instituciones educativas y organismos certificadores).
 
--Desarrollo propio de pasarela de pagos ni facturación compleja: ProCertify no construirá ni operará una pasarela de pagos propia (el procesamiento de pagos se delegará a un servicio externo especializado) ni contempla módulos de contabilidad o emisión de facturación electrónica.
+- Desarrollo propio de pasarela de pagos ni facturación compleja: ProCertify no construirá ni operará una pasarela de pagos propia (el procesamiento de pagos se delegará a un servicio externo especializado) ni contempla módulos de contabilidad o emisión de facturación electrónica.
 
 
 > Los criterios de aceptación y las exclusiones no se redactan como
@@ -121,9 +121,9 @@ flowchart TB
 | 3.4 | Verificación integral y regresión | Informe de pruebas de los 36 RF y 18 RNF, regresión de la beta y correcciones; reserva de tiempo separada por RSG-05 para retrabajo acotado. | MOD-00…10; RF-01…36; RNF-01…18; RI-01…06 |
 | 3.5 | Versión final validada | Producto completo validado con interesados y recomendado para entrega. El acta contractual de aceptación se firma una sola vez en 4.2. | MOD-00…10; RF-01…36; RNF-01…18; RI-01…06 |
 | 4.1 | Documentación técnica y de usuario | Manuales por perfil, despliegue, operación, APIs y limitaciones revisados y entregables versionados. | MOD-00…10; RF-01…36; RNF-09…12; RI-01…06 |
-| 4.2 | Acta de aceptación y cierre | Acta final única con aceptación del cliente, entrega de código/documentación, pendientes de garantía y cierre administrativo. | MOD-00…10; RF-01…36; RNF-01…18; RI-01…06 |
+| 4.2 | Acta de aceptación y cierre | Acta final única con aceptación del cliente, entrega de código/documentación, compromisos de garantía y cierre administrativo. | MOD-00…10; RF-01…36; RNF-01…18; RI-01…06 |
 
-La cobertura planificada de la beta es RF-01…04, RF-12…22 y RF-25…36: 27 de 36 HU (75 %), con umbral contractual mínimo de aceptación de al menos 26 de 36 HU (≥ 70 %) resueltas en beta (los criterios dependientes de MOD-09 o MOD-10 se difieren a la regresión de M4 según `08b`, Anexo 1, sección C; cualquier HU planificada pendiente dentro del margen de 8.1.a pasa al Inc. 2 sin reducir el cierre de 36/36 HU). El Inc. 2 agrega RF-05…11 y RF-23…24, nueve HU. Los RNF aplicables se verifican desde la beta y se repiten en la regresión final; RNF-15 se verifica cuando existe material de estudio. La moderación de material y los ajustes por apelaciones se activan en el Inc. 2.
+La cobertura planificada de la beta es RF-01…04, RF-12…22 y RF-25…36: 27 de 36 HU (75 %), con umbral contractual mínimo de aceptación de al menos 26 de 36 HU (≥ 70 %) resueltas en beta (los criterios dependientes de MOD-09 o MOD-10 se difieren a la regresión de M4 según `08b`, Anexo 1, sección C; cualquier HU planificada sin resolver dentro del margen de 8.1.a pasa al Inc. 2 sin reducir el cierre de 36/36 HU). El Inc. 2 agrega RF-05…11 y RF-23…24, nueve HU. Los RNF técnicos aplicables se verifican desde la beta y se repiten en la regresión final. RNF-15 se verifica cuando existe material de estudio. Las mediciones de RNF-07, RNF-08 y RNF-09 en beta sirven como diagnóstico y sus umbrales se aplican en M4. La moderación de material y los ajustes por apelaciones se activan en el Inc. 2.
 
 La infraestructura y la adquisición habilitan ambos incrementos; no se duplican como entregables. La arquitectura cubre todo el producto en el Inc. 1. La validación técnica final de 3.5 alimenta la única aceptación contractual y el cierre de 4.2.
 
@@ -138,13 +138,13 @@ A continuación se enumeran todos los artefactos que componen el proyecto (Entre
 | Portada y estado del proyecto | Wiki: [[Home]] | Reparto de los ejercicios de *tailoring* del equipo y tablero de estado de las Entregas 1 y 2. |
 | Extensión del modelo verbal | Wiki: [[01-Extension-Modelo-Verbal]] | Enunciado original intacto y extensiones del equipo en cursiva (funcionalidad adicional antifraude y requisito de calidad ≤ 300 ms, más aclaraciones de alcance). |
 | Tailoring de requisitos *(referencia)* | Wiki: [[02a-Tailoring-Normativo-Requisitos]] | Ejemplo resuelto de *tailoring* de ISO/IEC/IEEE 12207 y CMMI articulado con BABOK v3. Material de referencia del curso; no se edita. |
-| Actores | Wiki: [[02b-Actores]] | Cinco actores directos con necesidades sobre el software (`EXC-01`: Candidato, Administrador, Organismo de certificación, Institución educativa y Empresa externa). |
+| Actores | Wiki: [[02b-Actores]] | Cinco actores directos (Candidato, Administrador, Organismo de certificación, Institución educativa y Empresa externa). Por indicación del docente, los servicios externos se modelan como interfaces y no como actores. |
 | Necesidades del negocio | Wiki: [[02c-Necesidades-Negocio]] | Ocho necesidades de negocio (`N-01`–`N-08`) depuradas como intenciones de mercado según BABOK v3. |
 | Necesidades de los interesados | Wiki: [[02d-Necesidades-Interesados]] | Cuarenta y cuatro necesidades (`NI-01`–`NI-44`) trazadas a los cinco actores y a `N-01`–`N-08`. |
 | Requisitos de interfaz | Wiki: [[02e-Requisitos-Interfaz]] | Seis interfaces externas (`RI-01` a `RI-06`: IA, antifraude, pasarela de pagos, 2FA, correo y cámara/navegador). |
 | Requisitos funcionales y no funcionales | Issues: `#1`–`#11` (`tipo:modulo`), `#12`–`#65` (`36 RF` y `18 RNF`, sub-issues) + Project, vista **Registro de Requisitos** | Requisitos de solución agrupados por módulo, con historias de usuario, criterios de aceptación y métricas de calidad. |
 | Mapa de procesos (completo) | Wiki: [[03a-Mapa-Procesos-Caracterizacion]] | Selección justificada de 15 procesos de la ISO/IEC/IEEE 12207:2017 (estratégicos, clave y de apoyo), desglose de Entradas, Actividades, Salidas y Recursos, y diagrama del mapa. |
-| Mapa de procesos clave (generado) | [[03a-Mapa-Procesos-Caracterizacion]] (mapa de procesos) (repo principal, workflow de flujo único) | Representación de los 7 procesos clave generada automáticamente por GitHub Actions. |
+| Mapa de procesos clave (generado) | [docs/mapa-procesos.md](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-27/blob/main/docs/mapa-procesos.md) | Representación de los 7 procesos clave generada automáticamente por GitHub Actions. |
 | Tailoring de planificación *(referencia)* | Wiki: [[04a-Tailoring-Normativo-Planificacion-Proyecto]] | Ejemplo resuelto de *tailoring* de ISO/IEC/IEEE 12207 (6.3.1 a) y CMMI (PP). Material de referencia del curso; no se edita. |
 | Alcance, EDT y entregables | Wiki: [[04b-Declaracion-Alcance]] | Objetivos, restricciones, qué entra y qué no entra en el alcance, EDT/WBS de 16 paquetes con diagrama y este índice de entregables. |
 | Modelo de ciclo de vida | Wiki: [[04c-Modelo-Ciclo-Vida]] | Ciclo de vida incremental en dos entregas (beta en mes 3 con 27/36 RF = 75 %; versión final en mes 6 con 9 RF restantes) y su diagrama. |
@@ -159,7 +159,7 @@ A continuación se enumeran todos los artefactos que componen el proyecto (Entre
 | Proceso crítico 2 — Verificación (T7-2) | Wiki: [[07d-Proceso-Verificacion]] | Caracterización normativa de `6.4.9 Verificación` (ISO 12207 + CMMI `VE`) con citas textuales y narrativa de implementación (`@sgutierrezbe`). |
 | Proceso crítico 3 — Adquisición (T7-3) | Wiki: [[07e-Proceso-Adquisicion]] | Caracterización normativa de `6.1.1 Adquisición` (ISO 12207 + CMMI `SAM`) con citas textuales y narrativa de implementación (trabajo conjunto, coordina `@saandrader19`). |
 | Plan de Gestión del Proyecto (PMP v1.0) | Wiki: [[08a-PMP]] | Consolidación redactada del PMP bajo la estructura ISO/IEC/IEEE 16326:2009 con declaración explícita de brechas. |
-| Contrato | Wiki: [[08b-Contrato]] | Contrato de desarrollo de software a precio fijo por hitos (4 pagos sobre M1–M4), Anexo 1 de entregables y lista de verificación, adaptado a los riesgos de ProCertify. |
+| Contrato | Wiki: [[08b-Contrato]] | Contrato de desarrollo de software a precio fijo por hitos (4 pagos sobre M1–M4), Anexo 1 de entregables con el protocolo de carga de M4 y Anexo 2 con la trazabilidad de los 17 riesgos. |
 
 ### Entrega 2 — Plan de calidad y actualización del PMP
 
@@ -174,6 +174,6 @@ A continuación se enumeran todos los artefactos que componen el proyecto (Entre
 | KPI de `6.1.1 Adquisición` | Wiki: [[E2-03d-KPI-Adquisicion]] | Objetivo GQM, 4 preguntas y 3 KPI de proceso (`KPI-ADQ-1` a `KPI-ADQ-3`) sobre acuerdos/sandboxes, incidencias con proveedores y ejecución presupuestal de APIs. |
 | Ciclo de mejora continua (PDCA) | Wiki: [[E2-04a-Ciclo-PDCA]] | Ciclo PDCA simulado sobre `6.4.9 Verificación` (`KPI-VER-2`: `20,0 %` → `8,3 %` en piloto `[MOD-03]`), con disparo, Ishikawa, 5 porqués, hipótesis, plan, piloto, verificación y estandarización. |
 | Prácticas de mejora continua | Wiki: [[E2-05a-Practicas-Mejora-Continua]] | Tres prácticas permanentes (2 técnicas y 1 de gestión) integradas al ciclo incremental y conectadas a los 9 KPI de `6.4.8`, `6.4.9` y `6.1.1`. |
-| PMP actualizado (v2.0) | Wiki: [[08a-PMP]] *(actualizado sobre la misma página de Entrega 1)* | Historial de revisiones (`v1.0` → `v2.0`) y actualización de secciones de la ISO/IEC/IEEE 16326:2009 con el plan de calidad, los KPI, la estandarización del PDCA y las prácticas continuas. El contrato (`[[08b-Contrato]]`) no se modifica. |
+| PMP actualizado (v2.0) | Wiki: [[08a-PMP]] *(actualizado sobre la misma página de Entrega 1)* | Historial de revisiones (`v1.0` → `v2.0`) y actualización de secciones de la ISO/IEC/IEEE 16326:2009 con el plan de calidad, los KPI, la estandarización del PDCA y las prácticas continuas. |
 
 > **Nota:** cualquier página de wiki nueva que se genere durante el proyecto debe añadirse **tanto a este índice como a la barra de navegación** ([[_Sidebar]]). Un artefacto que no aparece en ninguno de los dos lugares se considera, a efectos prácticos, inexistente para quien lo califica.

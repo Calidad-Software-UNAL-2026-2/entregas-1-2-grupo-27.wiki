@@ -4,7 +4,7 @@ Autor y publicador: Samuel Gutierrez (@sgutierrezbe). Revisor: Juan Pablo Angel 
 
 ## Reservas
 
-El costo se construye de abajo hacia arriba a partir de las horas por persona de la hoja de cálculo adjunta del cronograma. Cada paquete se cobra según su función predominante; el responsable coordina, pero no ejecuta todas sus horas. El presupuesto usa las 3352 h asignadas a las ACT. La estimación FPA es de 3363 h. El equipo acordó cubrir las 11 h (0,3 %) con la reserva de contingencia asociada a RSG-05 (estimaciones optimistas). Se agregan nube, APIs y la provisión de garantía.
+El costo se construye de abajo hacia arriba a partir de las horas por persona de la hoja de cálculo adjunta del cronograma. Cada paquete se cobra según su función predominante; el responsable coordina, pero no ejecuta todas sus horas. La FPA distribuye 3.363 h por proporción de puntos de función (2.280 h en el Incremento 1 y 1.083 h en el Incremento 2), mientras el cronograma asigna 1.920 h hasta la beta y 1.432 h después porque el Incremento 2 concentra más trabajo de integración, verificación y cierre del que refleja ese reparto proporcional. Las 24 actividades suman 3.352 h, una diferencia de 11 h (0,3 %) que cubre la reserva de contingencia asociada a `#75 [RSG-05]`. Se agregan nube, APIs y la provisión de garantía.
 
 ### Tarifas y costos estimados
 
@@ -141,11 +141,11 @@ Los valores semanales se muestran redondeados al peso; las fórmulas acumulan co
 
 ## Resumen y conclusión del trabajo práctico en GitHub Projects
 
-El cronograma contiene cuatro hitos y 24 actividades ACT derivadas de los 16 paquetes de la EDT. Cada ACT contiene O/M/P, TE, σ, ES/EF/LS/LF, holgura, predecesoras, semanas y horas por persona; el libro verifica una carga de máximo 8 h/día y 40 h/semana. La entrega usará el Project calificable **#22** («PMP — grupo-27») y su vista **Roadmap**, con agrupación por Milestone, fechas Start date/Target date y etiqueta `ruta-critica` para actividades sin holgura.
+El cronograma contiene cuatro hitos y 24 actividades ACT derivadas de los 16 paquetes de la EDT. Cada ACT contiene O/M/P, TE, σ, ES/EF/LS/LF, holgura, predecesoras, semanas y horas por persona; el libro verifica una carga de máximo 8 h/día y 40 h/semana. La vista **Roadmap** del Project **#22** («PMP — grupo-27») muestra las actividades con fechas **Start date** y **Target date**. Cada actividad está asignada a su hito (Milestone), y la etiqueta `ruta-critica` identifica las que tienen holgura cero.
 
 Los hitos son M1 (22-ene-2027), M2 (5-feb), M3 beta (9-abr) y M4 final (9-jul), con 26 semanas desde el 11-ene. Ruta crítica protegida: ACT-01 → ACT-03 → ACT-05 → ACT-08 → ACT-10 → ACT-11 → ACT-12 → ACT-13 → ACT-18 → ACT-19 → ACT-20 → ACT-21 → ACT-22 → ACT-24. El Inc. 2 incluye diez días de reserva consumible; la probabilidad de cierre es de 97,38 % (probabilidad calculada con la media y la desviación estándar PERT de la ruta crítica, como en el ejemplo de clase (Gestión de Riesgos, diap. 42)).
 
-La beta conserva media de 65 días, σ = 3,6056 días y probabilidad aproximada de 50 %. Se evaluaron paralelización, reasignación y traslado de trabajo, pero no se demostró un colchón de cuatro días con los paquetes/estimaciones disponibles sin romper dependencias o 04c. El análisis está en `cronograma-resumen.md`. El margen antes de M3 sigue siendo un riesgo para la oferta con las fechas y duraciones O/M/P del cronograma. RSG-05 exige revisión semanal, priorización dentro del Inc. 1 y replanificación de detalle; la contingencia de apelaciones en beta es revisión manual acordada con el cliente, sin afirmar que RF-06 esté construida antes del Inc. 2. No se toma la reserva final como colchón de M3.
+La beta conserva media de 65 días, σ = 3,6056 días y probabilidad aproximada de 50 %. El equipo evaluó un colchón de cuatro días para M3 con las dependencias y cargas de [`cronograma-PERT-CPM.xlsx`](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-27/blob/main/docs/adjuntos/cronograma-PERT-CPM.xlsx). La construcción de módulos ya corre en paralelo y el examen adaptativo fija su duración (`#90 [ACT-08]`). Integración y verificación ocupan cada una a cuatro personas durante diez días (`#92 [ACT-10]` y `#93 [ACT-11]`). Los paquetes del segundo incremento ya están separados en [[04c-Modelo-Ciclo-Vida]]. Con ese desglose no se pudo justificar el margen. El margen antes de M3 sigue siendo un riesgo para la oferta con las fechas y duraciones O/M/P del cronograma. RSG-05 exige revisión semanal, priorización dentro del Inc. 1 y replanificación de detalle; la contingencia de apelaciones en beta es revisión manual acordada con el cliente, sin afirmar que RF-06 esté construida antes del Inc. 2. No se toma la reserva final como colchón de M3.
 
 El presupuesto y la curva complementan el cronograma del Project. Las fichas de hitos y actividades especifican fechas y dependencias. [[Home]] reúne las referencias del proyecto.
 
@@ -153,7 +153,7 @@ El presupuesto y la curva complementan el cronograma del Project. Las fichas de 
 
 - La hoja de cálculo adjunta del cronograma; [[08b-Contrato]], cláusulas 5, 6, 9 y 18.
 - Sesión 06 del curso (Proceso de Proyecto), diap. 12–13: recursos, línea base, reservas y curva de gasto.
-- material del curso sobre Gestión de Riesgos, diap. 18–20 y 40–41: VME y su diferencia frente al peor caso; diap. 47: respuestas con esfuerzo, contingencia y colchón.
+- Material del curso sobre Gestión de Riesgos, diap. 18–20 y 40–41: VME y su diferencia frente al peor caso; diap. 47: respuestas con esfuerzo, contingencia y colchón.
 - Los 17 riesgos están publicados como issues #66 a #82. [[05a-Intro-Gestion-Riesgos]] reúne el registro. Los escenarios monetarios y las probabilidades de la oferta se explican en esta página.
 
 La hoja de cálculo adjunta conserva las fórmulas y los supuestos para revisar y actualizar el presupuesto y la curva S.
@@ -162,16 +162,16 @@ La hoja de cálculo adjunta conserva las fórmulas y los supuestos para revisar 
 
 Estos valores sirven de referencia para [[08b-Contrato]]. El tratamiento tributario se define antes de la firma.
 
-| Marcador | Valor |
+| Concepto | Valor |
 |---|---|
-| `{{PRECIO_TOTAL}}` | 264.144.210 |
-| `{{PAGO_M1}}` | 52.828.842 |
-| `{{PAGO_M2}}` | 52.828.842 |
-| `{{PAGO_M3}}` | 79.243.263 |
-| `{{PAGO_M4}}` | 79.243.263 |
-| `{{FECHA_INICIO}}` | 2027-01-11 |
-| `{{FECHA_M1}}` | 2027-01-22 |
-| `{{FECHA_M2}}` | 2027-02-05 |
-| `{{FECHA_M3}}` | 2027-04-09 |
-| `{{FECHA_M4}}` | 2027-07-09 |
-| `{{TOPE_COSTO_APIS}}` | 3.267.000 |
+| Precio total del contrato (COP) | 264.144.210 |
+| Pago del hito M1 (20 %, COP) | 52.828.842 |
+| Pago del hito M2 (20 %, COP) | 52.828.842 |
+| Pago del hito M3 (30 %, COP) | 79.243.263 |
+| Pago del hito M4 (30 %, COP) | 79.243.263 |
+| Fecha de inicio | 2027-01-11 |
+| Fecha del hito M1 | 2027-01-22 |
+| Fecha del hito M2 | 2027-02-05 |
+| Fecha del hito M3 (beta) | 2027-04-09 |
+| Fecha del hito M4 (versión final) | 2027-07-09 |
+| Tope contractual de consumo de APIs (COP) | 3.267.000 |

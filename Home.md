@@ -31,7 +31,7 @@ La rúbrica contempla cinco ejercicios evaluables de *tailoring* (ISO/IEC/IEEE 1
 | 2 | Actores, necesidades de negocio e interesados y requisitos de interfaz | [[02b-Actores]], [[02c-Necesidades-Negocio]], [[02d-Necesidades-Interesados]], [[02e-Requisitos-Interfaz]] | ✅ |
 | 2 | Módulos (`#1`–`#11`) y requisitos (`36 RF`, `18 RNF`, `#12`–`#65`) | Pestaña Issues + vista **Registro de Requisitos** del Project | ✅ |
 | 3 | Caracterización del mapa de procesos (15 procesos 12207:2017) | [[03a-Mapa-Procesos-Caracterizacion]] | ✅ |
-| 3 | Mapa de procesos clave (7 procesos) | [[03a-Mapa-Procesos-Caracterizacion]] (mapa de procesos) (generado por GitHub Actions) | ✅ |
+| 3 | Mapa de procesos clave (7 procesos) | [docs/mapa-procesos.md](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-27/blob/main/docs/mapa-procesos.md) (generado por GitHub Actions) | ✅ |
 | 4 | Tailoring de planificación *(referencia)* | [[04a-Tailoring-Normativo-Planificacion-Proyecto]] | — |
 | 4 | Declaración de alcance, EDT (16 paquetes) y entregables | [[04b-Declaracion-Alcance]] | ✅ |
 | 4 | Modelo de ciclo de vida (incremental, 2 incrementos) | [[04c-Modelo-Ciclo-Vida]] | ✅ |
@@ -51,12 +51,6 @@ La rúbrica contempla cinco ejercicios evaluables de *tailoring* (ISO/IEC/IEEE 1
 
 La Entrega 2 se trabaja en este mismo repositorio, en esta wiki y en el mismo Project. Las páginas nuevas llevan el prefijo `E2-` y están agrupadas bajo la sección **Entrega 2** del menú lateral.
 
-> **El repositorio cambió de nombre: ahora es `entregas-1-2-grupo-27`,** porque aquí se trabajan las Entregas 1 y 2, que se califican juntas. Todo el contenido, los issues, la wiki y el Project siguen igual, y GitHub redirige el nombre anterior. Cada integrante debe actualizar su clon local con:
->
-> ```
-> git remote set-url origin https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-27.git
-> ```
-
 | Paso | Contenido | Dónde vive | Estado |
 |---|---|---|---|
 | 1 | Selección de características de producto (ISO/IEC 25010:2011: 4 incluidas, 4 excluidas) | [[E2-01a-Seleccion-Caracteristicas]] | ✅ |
@@ -65,13 +59,13 @@ La Entrega 2 se trabaja en este mismo repositorio, en esta wiki y en el mismo Pr
 | 3 | KPI de los 3 procesos críticos (`9` KPI) *(molde: [[E2-03a-Molde-KPI-Proceso]])* | [[E2-03b-KPI-Integracion]], [[E2-03c-KPI-Verificacion]], [[E2-03d-KPI-Adquisicion]] | ✅ |
 | 4 | Ciclo PDCA simulado sobre `6.4.9 Verificación` (`KPI-VER-2`) + Ishikawa | [[E2-04a-Ciclo-PDCA]] | ✅ |
 | 5 | Prácticas de mejora continua (2 técnicas y 1 de gestión, ligadas a los 9 KPI) | [[E2-05a-Practicas-Mejora-Continua]] | ✅ |
-| 6 | PMP v2.0 actualizado con historial de revisiones *(el contrato [[08b-Contrato]] no se modifica)* | [[08a-PMP]] (la misma página de la Entrega 1) | ✅ |
+| 6 | PMP v2.0 actualizado con historial de revisiones | [[08a-PMP]] (la misma página de la Entrega 1) | ✅ |
 
-**Paso 6 — historial de revisiones.** Al inicio de [[08a-PMP]] se incluye la tabla de versiones en lenguaje natural (primero el commit de v1.0 de Entrega 1 y luego el commit de v2.0 de Entrega 2):
+**Paso 6 — historial de revisiones.** Al inicio de [[08a-PMP]] se incluye la tabla de versiones.
 
 | Versión | Fecha | Secciones que cambiaron | Por qué |
 |---|---|---|---|
 | 1.0 | 2026-12-14 | Versión inicial | Entrega 1 |
 | 2.0 | 2026-12-14 | `5.1.2`; `5.2`–`5.3`; `5.4`, `5.4.2`, `5.4.4`, `5.4.5`; `5.5.2.2`–`5.5.2.4`; `5.6`, `5.6.1`–`5.6.6`; `5.8`, `5.8.4`–`5.8.9`; `5.10` | Integra E2, referencias y términos; PDCA, prácticas, herramientas y aceptación por medidas; calendario y capacidad (30 h simuladas sujetas a aprobación si se ejecuta el piloto); trazabilidad, controles y proveedores; CAR/MED, calidad en uso, KPI, compuerta RNF y cambios de Actuar en 07d; soportes, revisión cruzada y brechas. |
 
-**Paso 6 — revisión cruzada.** Antes de consolidar cada versión del PMP, cada artefacto lo revisa un integrante distinto de quien lo elaboró (rotación en anillo: `@pdanna632` → `@saandrader19` → `@jangelz-unal` → `@sgutierrezbe` → `@pdanna632`). La evidencia queda como comentarios en los issues o commits de verificación en las páginas de la wiki.
+**Paso 6 — revisión cruzada.** El 14-dic-2026 el equipo revisa los artefactos en GitHub. Danna Perez revisa el trabajo de Samuel Andrade, Samuel Andrade el de Juan Pablo Angel, Juan Pablo Angel el de Samuel Gutierrez y Samuel Gutierrez el de Danna Perez. Los revisores registran sus observaciones en comentarios de los issues revisados (módulos, riesgos, actividades de ruta crítica, características y medidas) y en commits de revisión en la wiki.

@@ -5,7 +5,7 @@
 - **Precio fijo.** El tipo de contrato define quién asume el riesgo si el trabajo cuesta más (diap. 32). Se elige precio fijo porque ProCertify tiene una línea base estable (36 RF y 18 RNF con criterios o métricas, `04c`) y la diap. 35 lo recomienda con requisitos claros; se descartan el costo más honorario fijo (para investigación) y el costo más porcentaje (prohibido por el FAR).
 - **Por hitos.** Cuatro pagos ligados a M1 arranque, M2 diseño, M3 beta (mes 3) y M4 entrega final (mes 6), como propone la diap. 40; las fechas de los hitos corresponden a fechas nominales de entrega (sin festivos), cada pago se causa únicamente con el acta de aceptación definitiva y el siguiente incremento puede arrancar mediante aceptación condicional mientras corren revisiones o correcciones no bloqueantes (plazos en días hábiles colombianos).
 - **Riesgos.** El precio fijo deja el sobrecosto en el Proveedor (diap. 34), así que se acota con cláusulas tomadas del registro: control de cambios (RSG-11, `#72`), proveedores externos sin exoneración automática (RSG-04), tope de costos de APIs (RSG-10) y una penalización con base y tope, que responde las preguntas de la diap. 42.
-- **Dominio.** La beta se acepta con al menos el 70 % de las HU resueltas en Beta (≥ 26 de 36 HU, de las 27 planificadas en el Incremento 1, difiriendo a M4 los criterios que dependen de `[MOD-09]` o `[MOD-10]`) y una cuenta de cada tipo de usuario (`01`); el bloqueo de pestaña se limita a lo que el navegador permite (RSG-02, `#67`); como las apelaciones (`RF-06`) llegan en el Incremento 2, la beta usa revisión manual (RSG-01, RSG-07); y los datos biométricos se tratan bajo la Ley 1581 de 2012 (RSG-09, `#71`).
+- **Dominio.** La beta se acepta con al menos el 70 % de las HU resueltas en Beta (≥ 26 de 36 HU, de las 27 planificadas en el Incremento 1, difiriendo a M4 los criterios que dependen de `[MOD-09]` o `[MOD-10]`) y una cuenta de cada tipo de usuario (`01`); el examen usa pantalla completa cuando el navegador lo permite, advierte al intentar cerrar y registra las pérdidas de foco (`#67 [RSG-02]`); como las apelaciones (`RF-06`) llegan en el Incremento 2, la beta usa revisión manual (RSG-01, RSG-07); y los datos biométricos se tratan bajo la Ley 1581 de 2012 (RSG-09, `#71`).
 - **Estructura.** Sigue la de la clase (diap. 40 a 43), con Anexo 1 de entregables y aceptación, y termina con la lista de verificación de la diap. 38. Como advierte la diap. 39, un contrato real debe revisarlo un abogado.
 
 ---
@@ -41,7 +41,7 @@
 
 1.3. **Historia de Usuario (HU):** cada uno de los 36 RF de la Línea Base. En la **Beta (Hito M3)**, una HU se considera **resuelta en Beta** cuando cumple todos sus criterios de aceptación verificables en el Incremento 1; los criterios expresamente listados en el Anexo 1, sección C, que dependen de módulos del Incremento 2 (`[MOD-09]` o `[MOD-10]`), se difieren a la regresión de M4 y no impiden contar esa HU como resuelta en Beta. En la **Versión Final (Hito M4)**, una HU está **resuelta** únicamente cuando cumple el 100 % de sus criterios de aceptación, incluidos los criterios diferidos de la sección C.
 
-1.4. **Incremento 1 o Beta:** módulos MOD-01, MOD-02, MOD-04, MOD-05, MOD-06, MOD-07 y MOD-08 (27 de los 36 RF planificados, 75 %; umbral mínimo contractual de aceptación: al menos 26 de 36 HU resueltas en Beta, cláusula 8.1.a). **Incremento 2 o Versión Final:** módulos MOD-03, MOD-09 y MOD-10 (9 de los 36 RF restantes, más cualquier HU planificada del Incremento 1 que haya quedado pendiente bajo el margen de la cláusula 8.1.a), completando el 100 % (36 de 36 HU) en M4.
+1.4. **Incremento 1 o Beta:** módulos MOD-01, MOD-02, MOD-04, MOD-05, MOD-06, MOD-07 y MOD-08 (27 de los 36 RF planificados, 75 %; umbral mínimo contractual de aceptación: al menos 26 de 36 HU resueltas en Beta, cláusula 8.1.a). **Incremento 2 o Versión Final:** módulos MOD-03, MOD-09 y MOD-10 (9 de los 36 RF restantes, más cualquier HU planificada del Incremento 1 que se haya diferido dentro del margen de la cláusula 8.1.a), completando el 100 % (36 de 36 HU) en M4.
 
 1.5. **Hito:** cada uno de los cuatro puntos de control M1 a M4 de la cláusula 4. **Fecha del Hito:** la fecha nominal de entrega fijada en la cláusula 4.3 (calculada según el calendario nominal sin festivos del cronograma) en la que el Proveedor debe poner el entregable del Hito a disposición del Cliente, completo y en condiciones de ser aceptado. **Fecha de Entrega Conforme:** la fecha en que el Proveedor puso a disposición del Cliente el entregable que finalmente recibe acta de aceptación definitiva. **Aceptación condicional:** el acta prevista en la cláusula 7.3.i que autoriza el inicio del siguiente incremento sin causar el pago del Hito.
 
@@ -130,7 +130,7 @@ Las fechas anteriores son fechas nominales de entrega del Proveedor. En el crono
 
 6.3. **Exceso sobre el tope.** Lo asume el **Cliente** si se debe a un uso mayor que el aprobado en el Plan de Beta (más Usuarios Selectos, exámenes o duración) o a un cambio aprobado según la cláusula 12; el Proveedor lo cobra a costo, contra soportes del proveedor externo y sin honorario adicional. Lo asume el **Proveedor** si se debe a pruebas repetidas evitables, a una mala configuración suya o a un incumplimiento de lo previsto en 6.2.
 
-6.4. **Plan de Beta.** Es un entregable de M2 (Anexo 1, EDT 2.2) que fija el número de Usuarios Selectos, la cantidad estimada de exámenes y la duración de la Beta, y el número máximo de candidatos concurrentes esperado en la Versión Final. Lo aprueba el Cliente y es la base de 6.3 y de las pruebas de carga (cláusula 9.7).
+6.4. **Plan de Beta.** Es un entregable de M2 (Anexo 1, EDT 2.2) que fija el número de Usuarios Selectos, la cantidad estimada de exámenes y la duración de la Beta, así como la concurrencia máxima para la prueba de carga de M3. El Cliente lo aprueba y se usa como base para la cláusula 6.3 y la prueba de M3. La prueba de M4 sigue el protocolo del Anexo 1, sección B (`#24 [RNF-02]`).
 
 6.5. **Consumo productivo.** El consumo de Servicios Externos con usuarios reales fuera de la Beta, y la infraestructura en la nube posterior a la aceptación final, están a cargo del Cliente. Al aceptar la Versión Final, el Proveedor cede al Cliente su posición en los acuerdos con los proveedores externos, o colabora para que el Cliente los suscriba, y le entrega las credenciales y la configuración correspondientes.
 
@@ -160,13 +160,13 @@ h) **Silencio.** El silencio del Cliente no equivale a aceptación. Los días h�
 
 i) **Aceptación condicional y arranque del siguiente incremento.** Para evitar que los plazos de revisión formal de los literales (b) o (e) detengan el inicio de la fase o del incremento siguiente (en especial el arranque del Incremento 2 en `ACT-13` tras la entrega de M3), las partes pueden firmar un **acta de aceptación condicional** cuando el entregable haya sido puesto a disposición sin defectos bloqueantes conocidos y existan observaciones en revisión o corrección no bloqueante. La aceptación condicional autoriza iniciar de inmediato las actividades del siguiente incremento, **no causa el pago del Hito** (que permanece condicionado al acta de aceptación definitiva de la cláusula 5.2) y no exonera al Proveedor de cerrar los defectos mayores conforme a los literales (d) a (g). Si el Cliente utiliza su plazo de revisión formal sin otorgar aceptación condicional y ello impide iniciar las actividades dependientes del incremento siguiente, los días hábiles colombianos de espera de revisión del Cliente no cuentan como retraso del Proveedor y corren proporcionalmente las fechas nominales posteriores (cláusulas 1.10 y 19.4).
 
-7.4. **Requisitos que se miden en el tiempo.** `RNF-03` (disponibilidad mensual ≥ 99,9 %, `#25`) y `RNF-04` (MTBF ≥ 1000 horas y MTTR < 43 min, `#26`) no se pueden demostrar con una prueba corta. Antes de la aceptación final, el Proveedor demuestra la capacidad de cumplirlos según el Anexo 1: deja configurado el monitoreo, mide la disponibilidad durante la Beta y las pruebas, y comprueba el MTTR con simulacros de falla y recuperación. Durante la garantía, la operación de la Plataforma está a cargo del Cliente (cláusula 3, literal e); los indicadores se calculan con los registros de esa operación y el Proveedor solo responde, según la cláusula 18, por los incumplimientos causados por defectos del software.
+7.4. **Requisitos que se miden en el tiempo.** `RNF-03` (disponibilidad mensual ≥ 99,9 %, `#25`) y `#26 [RNF-04]` (MTBF ≥ 1000 horas y MTTR < 43 minutos por incidente) no se pueden demostrar con una prueba corta. Antes de la aceptación final, el Proveedor demuestra la capacidad de cumplirlos según el Anexo 1: deja configurado el monitoreo, mide la disponibilidad durante la Beta y las pruebas, y comprueba el MTTR (tiempo medio de recuperación) con simulacros de falla y recuperación. Para cada ventana de observación se reporta el promedio de los tiempos de recuperación por incidente y se distingue entre fallas reales y simuladas. Si no hubo incidentes en la ventana se registra que el MTTR no se pudo calcular. El tiempo real acumulado de caída se contrasta con la disponibilidad mensual de `#25 [RNF-03]`. Durante la garantía, la operación de la Plataforma está a cargo del Cliente (cláusula 3, literal e); los indicadores se calculan con los registros de esa operación y el Proveedor solo responde, según la cláusula 18, por los incumplimientos causados por defectos del software.
 
 ## Cláusula 8. Aceptación de la Beta (Hito M3)
 
 8.1. La Beta se acepta cuando se cumplen **todas** estas condiciones:
 
-a) **Setenta por ciento (70 %) de las HU resueltas en Beta.** La medida es la cantidad de HU de la Línea Base resueltas en Beta conforme a la cláusula 1.3, sin ponderar por tamaño. El 70 % de 36 HU equivale a 25,2, que se redondea hacia arriba a un umbral mínimo contractual de **al menos 26 de las 36 HU** (de las 27 HU planificadas en el Incremento 1). Las ocho (8) HU del Incremento 1 con criterios dependientes de `[MOD-09]` o `[MOD-10]` (cláusula 11.4 y Anexo 1, sección C) cuentan como resueltas en Beta cuando cumplen todos sus criterios verificables en el Incremento 1; sus criterios diferidos se verifican obligatoriamente en la regresión de M4. Si una de las 27 HU planificadas no alcanza a quedar resuelta en M3 (manteniendo al menos 26 de 36 HU resueltas en Beta, sin afectar los flujos principales de 8.2 ni dejar defectos bloqueantes abiertos), dicha HU queda registrada en el acta de M3 como pendiente obligatorio para completarse en el Incremento 2 (EDT 3.1 y 3.4), sin reducir el alcance total de 36 de 36 HU exigido en M4.
+a) **Setenta por ciento (70 %) de las HU resueltas en Beta.** La medida es la cantidad de HU de la Línea Base resueltas en Beta conforme a la cláusula 1.3, sin ponderar por tamaño. El 70 % de 36 HU equivale a 25,2, que se redondea hacia arriba a un umbral mínimo contractual de **al menos 26 de las 36 HU** (de las 27 HU planificadas en el Incremento 1). Las ocho (8) HU del Incremento 1 con criterios dependientes de `[MOD-09]` o `[MOD-10]` (cláusula 11.4 y Anexo 1, sección C) cuentan como resueltas en Beta cuando cumplen todos sus criterios verificables en el Incremento 1; sus criterios diferidos se verifican obligatoriamente en la regresión de M4. Si una de las 27 HU planificadas no alcanza a quedar resuelta en M3 (manteniendo al menos 26 de 36 HU resueltas en Beta, sin afectar los flujos principales de 8.2 ni dejar defectos bloqueantes abiertos), dicha HU queda registrada en el acta de M3 como trabajo obligatorio del Incremento 2 (EDT 3.1 y 3.4), sin reducir el alcance total de 36 de 36 HU exigido en M4.
 
 b) **Una cuenta de cada tipo de usuario.** Los Usuarios Selectos crean, y usan sin errores bloqueantes, una cuenta de cada uno de los cinco tipos de usuario y completan en ella el flujo principal disponible en la Beta (8.2).
 
@@ -176,13 +176,13 @@ c) **Informe de verificación entregado** (EDT 2.5), sin defectos bloqueantes ab
 
 | Tipo de usuario | Flujo principal en la Beta | RF principales |
 |---|---|---|
-| Candidato | Registro con 2FA, selección y programación de una certificación, examen con autoguardado y antifraude, resultado y descarga del certificado | RF-01, RF-02, RF-29 a RF-36, RF-12 a RF-14, RF-17 |
+| Candidato | Registro e inicio de sesión con 2FA en cuentas protegidas, selección y programación de una certificación, examen con autoguardado y antifraude, resultado y descarga del certificado | RF-01, RF-02, RF-29 a RF-36, RF-12 a RF-14, RF-17 |
 | Organismo de certificación | Registro validado por un administrador, publicación de una certificación y de su examen, consulta de resultados | RF-01, RF-20 a RF-22, RF-15 |
 | Institución educativa | Registro y validación por un administrador. La publicación de material (`[MOD-03]`) llega en el Incremento 2 | RF-01, RF-25 |
 | Empresa | Registro corto y verificación de un certificado con su código | RF-01, RF-18 |
 | Administrador | Validación de organismos e instituciones, gestión de cuentas, moderación y reportes | RF-25 a RF-28 |
 
-8.3. **Lo que la Beta no exige.** La Beta no exige las HU del Incremento 2 (RF-05 a RF-11, RF-23 y RF-24) ni los umbrales de `RNF-07`, `RNF-08` y `RNF-09`, que se miden en la validación de la Versión Final.
+8.3. **Calidad en uso en la Beta y la Versión Final.** Las mediciones de `#29 [RNF-07]`, `#30 [RNF-08]` y `#31 [RNF-09]` en M3 sirven como diagnóstico. Sus umbrales se aplican para la aceptación de M4 según el Anexo 1, sección B. Las HU del Incremento 2 (RF-05 a RF-11, RF-23 y RF-24) se exigen en M4.
 
 8.4. **Dependencia de un Servicio Externo.** Una HU que no pueda resolverse porque un proveedor externo no entregó su sandbox o cambió sus condiciones sigue contando como no resuelta, salvo que se cumpla lo dispuesto en la cláusula 10.3.
 
@@ -192,7 +192,7 @@ c) **Informe de verificación entregado** (EDT 2.5), sin defectos bloqueantes ab
 
 ## Cláusula 9. Requisitos que dependen del navegador, de terceros o del entorno
 
-9.1. **Bloqueo de pestaña (RSG-02, `#67`; `RF-34`, `#60`; `RI-06`).** Los navegadores no permiten que una página impida el cambio de pestaña o de ventana; solo permiten detectar la pérdida de foco. Las partes acuerdan que «bloquear» se cumple cuando la Plataforma: (a) mantiene el examen en el modo de pantalla completa del navegador y en primer plano en la medida en que el navegador lo permita; (b) advierte al candidato cuando intenta cerrar la pestaña o la ventana; y (c) detecta y registra **siempre** cada salida de pantalla completa, pérdida de foco o intento de salida como evento del sistema antifraude (`RF-34`, criterios 2 y 3). El criterio 1 de `RF-34` («el sistema lo impide») se entiende en ese sentido, y las partes dejan constancia de este acuerdo en un comentario del issue `#60`. El Proveedor no incumple por no impedir lo que el navegador no permite.
+9.1. **Supervisión del examen (`#67 [RSG-02]`, `#60 [RF-34]`, `RI-06`).** Los navegadores restringen el control de la pestaña o ventana a la detección de la pérdida de foco. La Plataforma mantiene el examen en pantalla completa y en primer plano en la medida en que el navegador lo permita. Advierte al candidato cuando intenta cerrar la pestaña o ventana y detecta y registra cada salida de pantalla completa, pérdida de foco o intento de salida como evento del sistema antifraude. Las partes dejan constancia del acuerdo sobre el criterio 1 en un comentario de `#60 [RF-34]`.
 
 9.2. **Falsos positivos y fraudes no detectados (RSG-01, `#66`; `RF-35`, `#61`; `RF-36`, `#62`; `RI-02`).** El agente antifraude es un servicio externo cuyo comportamiento con cámaras, iluminación y candidatos diversos no se conoce de antemano. El Proveedor no garantiza una tasa de detección del 100 % ni la ausencia de falsos positivos. Se obliga a: definir con el proveedor del agente los parámetros de sensibilidad; probarlos en la Beta con Usuarios Selectos en distintos dispositivos y condiciones de luz; guardar los registros de cada evento (imagen, hora y tipo de alerta) para revisión; y ajustar la sensibilidad con base en la Beta antes de la Versión Final.
 
@@ -216,7 +216,7 @@ c) **Informe de verificación entregado** (EDT 2.5), sin defectos bloqueantes ab
 
 10.4. **Sustitución.** Si debe sustituirse un proveedor externo por su incumplimiento o por cambio de sus condiciones, el Proveedor asume el retrabajo de los conectores. Si la sustitución es una decisión del Cliente, se trata como cambio de alcance (cláusula 12).
 
-10.5. **Decisiones técnicas del Proveedor** (RSG-16, RSG-17). Antes de elegir el SDK del antifraude, el Proveedor evalúa al menos dos alternativas frente a `RNF-16` (≤ 300 ms) y `RNF-17` (confidencialidad), y antes de elegir la librería de componentes del frontend evalúa al menos dos que cumplan WCAG AA y verifica la accesibilidad de la elegida (`RNF-10`). Registra las decisiones y las pone a disposición del Cliente. El ahorro de tiempo o de costo que resulte de esas elecciones queda con el Proveedor y no modifica el precio ni el alcance.
+10.5. **Decisiones técnicas del Proveedor** (RSG-16, RSG-17). Antes de elegir el SDK del antifraude, el Proveedor evalúa al menos dos alternativas frente a `RNF-16` (≤ 300 ms) y `RNF-17` (confidencialidad), y antes de elegir la librería de componentes del frontend evalúa al menos dos que cumplan WCAG 2.1 nivel AA y verifica la accesibilidad de la elegida (`RNF-10`). Registra las decisiones y las pone a disposición del Cliente. El ahorro de tiempo o de costo que resulte de esas elecciones queda con el Proveedor y no modifica el precio ni el alcance.
 
 10.6. **Pagos y comisiones** (RSG-15, `#74`; `RF-09` a `RF-11`, `#20` a `#22`). El Proveedor usa una pasarela de pagos certificada que asuma el procesamiento y la dispersión, y prueba el cálculo de comisiones con casos límite en la verificación. El Proveedor responde por los errores del cálculo de comisión implementado en la Plataforma, dentro de la garantía. Los errores del procesamiento o de la dispersión que se originen en la pasarela se reclaman según el acuerdo con ella. Después de la aceptación final, la conciliación mensual entre los registros de ProCertify y los reportes de la pasarela es una tarea operativa del Cliente, para la cual la Plataforma entrega la consulta de `RF-11`.
 
@@ -262,7 +262,7 @@ c) revisar y aceptar o rechazar los entregables en los plazos de la cláusula 7.
 
 d) aportar, por medio de los organismos de certificación y de las instituciones educativas, las respuestas esperadas, las respuestas de prueba para el piloto de la cláusula 9.3 y el contenido académico necesarios para las pruebas, porque su creación está fuera del alcance (cláusula 3.2.c);
 
-e) informar el número máximo de candidatos concurrentes esperado, para las pruebas de carga (cláusula 9.7);
+e) acordar la concurrencia máxima de M3 en el Plan de Beta (cláusula 6.4). La prueba de M4 se rige por el Anexo 1, sección B;
 
 f) designar el administrador y el correo del procedimiento de la cláusula 11;
 
@@ -422,7 +422,7 @@ Este anexo es la base para decidir si el producto cumple. Cada entregable corres
 | 2 — Final (M4) | `[MOD-09]` Soporte, reportes técnicos y apelaciones (`#10`) | RF-05 a RF-08 (`#16` a `#19`) |
 | 2 — Final (M4) | `[MOD-10]` Pagos y comisiones (`#11`) | RF-09 a RF-11 (`#20` a `#22`) |
 
-Total: 27 RF en el Incremento 1 y 9 RF en el Incremento 2. Los RNF son transversales (`[MOD-00]`, `#1`); su verificación está en la sección B.
+Total: 27 RF en el Incremento 1 y 9 RF en el Incremento 2. Doce RNF transversales se agrupan en `#1 [MOD-00]` (RNF-01 a RNF-12). De los seis específicos, RNF-13 y RNF-14 están en `#8 [MOD-07]`, RNF-15 en `#4 [MOD-03]`, RNF-16 y RNF-17 en `#6 [MOD-05]`, y RNF-18 en `#5 [MOD-04]`. La sección B describe su verificación.
 
 ## A. Entregables por Hito (EDT)
 
@@ -434,10 +434,10 @@ Total: 27 RF en el Incremento 1 y 9 RF en el Incremento 2. Los RNF son transvers
 | **M2 — Pago 2** | | | |
 | 1.2 | Infraestructura en la nube y CI (entornos de desarrollo y pruebas) | RNF-12 (`#34`), RSG-03 | Los entornos de desarrollo y pruebas están desplegados. El pipeline de CI ejecuta en cada integración las pruebas automatizadas y el análisis estático, demostrado con una ejecución sobre un cambio de prueba |
 | 2.1 | Arquitectura de los 10 módulos | RNF-16 (`#63`), RNF-17 (`#64`); RSG-03, RSG-08, RSG-16 | El documento cubre MOD-01 a MOD-10. Cada RF y RNF se traza a un componente. El envío de video y eventos del antifraude es asíncrono y separado del flujo de preguntas. Consta la elección del SDK del antifraude, con al menos dos alternativas evaluadas frente a `RNF-16` y `RNF-17`. Consta la estrategia de autoescalado |
-| 2.2 | Diseño técnico y de interfaz del Incremento 1, y Plan de Beta | RF-34 (`#60`), RF-35 (`#61`), RF-33 (`#59`), RNF-10 (`#32`); RSG-02, RSG-12, RSG-13, RSG-17 | El diseño cubre los 27 RF del Incremento 1 con matriz RF a diseño. La interfaz cumple WCAG AA (consta la elección entre dos librerías de componentes). El examen usa pantalla completa y registra los eventos de salida (cláusula 9.1). Hay prueba previa de cámara y navegador, y gestos alternativos. El Plan de Beta (Usuarios Selectos, exámenes, duración y concurrencia máxima) está aprobado por el Cliente |
+| 2.2 | Diseño técnico y de interfaz del Incremento 1, y Plan de Beta | RF-34 (`#60`), RF-35 (`#61`), RF-33 (`#59`), RNF-10 (`#32`); RSG-02, RSG-12, RSG-13, RSG-17 | El diseño cubre los 27 RF del Incremento 1 con matriz RF a diseño. La interfaz cumple WCAG 2.1 nivel AA (consta la elección entre dos librerías de componentes). El examen usa pantalla completa cuando el navegador lo permite, advierte al intentar cerrar y registra cada pérdida de foco (cláusula 9.1). Hay prueba previa de cámara y navegador, y gestos alternativos. El Plan de Beta (Usuarios Selectos, exámenes, duración y concurrencia máxima) está aprobado por el Cliente |
 | **M3 — Pago 3** | | | |
 | 2.3 | Microservicios MOD-01, 02, 04, 05, 06, 07 y 08 | 27 RF planificados (umbral M3: ≥ 26/36 HU); RNF-12 (`#34`) | Al menos 26 de las 27 HU planificadas del Incremento 1 (≥ 70 % de las 36 HU totales, cláusulas 1.3 y 8.1.a) están implementadas con pruebas unitarias, cubriendo los flujos principales de los cinco tipos de usuario (cláusula 8.2); cualquier HU planificada faltante (máximo una) queda registrada en el acta de M3 para entrega en el Incremento 2. La complejidad ciclomática es ≤ 12 por función o método en el análisis estático. No hay defectos bloqueantes conocidos |
-| 2.4 | Plataforma integrada con `RI-01`, `RI-02`, `RI-04`, `RI-05` y `RI-06` | RF-02 (`#13`), RF-13 (`#36`), RF-35 (`#61`), RNF-06 (`#28`), RNF-11 (`#33`), RNF-16 (`#63`); RSG-08, RSG-12 | Cada integración funciona en el ambiente de la Beta. El 100 % de los inicios de sesión de cuentas protegidas usa 2FA. El acceso a la cámara funciona en Chromium, Firefox y Safari. La sobrecarga del antifraude es ≤ 300 ms medida con y sin antifraude. |
+| 2.4 | Plataforma integrada con `RI-01`, `RI-02`, `RI-04`, `RI-05` y `RI-06` | RF-02 (`#13`), RF-13 (`#36`), RF-35 (`#61`), RNF-06 (`#28`), RNF-11 (`#33`), RNF-16 (`#63`); RSG-08, RSG-12 | Cada integración funciona en el ambiente de la Beta. El 100 % de los inicios de sesión en cuentas protegidas usa 2FA, según la sección B. El acceso a la cámara funciona en Chromium, Firefox y Safari. La sobrecarga del antifraude es ≤ 300 ms medida con y sin antifraude. |
 | 2.5 | Informe de verificación de RF y RNF de la Beta | RF del Incremento 1; RNF de la sección B; RSG-03, RSG-06, RSG-07 | El informe muestra el resultado de cada criterio verificable en Beta de las HU del Incremento 1 (planificadas: 27 RF; umbral mínimo M3: ≥ 26 de 36 HU resueltas en Beta según cláusulas 1.3 y 8.1.a, con los criterios diferidos de la sección C marcados expresamente) y la medición de los RNF de la sección B para M3. Incluye la matriz de trazabilidad, el resultado del piloto de calificación (cláusula 9.3), las pruebas de carga (cláusula 9.7) y las pruebas de desconexión simulada (`RNF-18`). Los defectos abiertos están clasificados |
 | 2.6 | Beta validada | RF del Incremento 1; RSG-05 | Acta de aceptación según las cláusulas 1.3 y 8: al menos 26 de las 36 HU (≥ 70 %, de las 27 planificadas en el Incremento 1) resueltas en Beta —aplicando la sección C para los criterios diferidos al Incremento 2— y una cuenta operativa de cada uno de los cinco tipos de usuario (cláusula 8.2) |
 | **M4 — Pago 4** | | | |
@@ -446,7 +446,7 @@ Total: 27 RF en el Incremento 1 y 9 RF en el Incremento 2. Los RNF son transvers
 | 3.1 | Ajustes de la Beta y diseño del Incremento 2 | RF-05 a RF-11, RF-23, RF-24; RSG-01 | Los defectos bloqueantes y mayores de la Beta están corregidos (y, si se usó el margen de la cláusula 8.1.a, la HU diferida del Incremento 1 queda incorporada en el plan del Incremento 2). Los ajustes pedidos están clasificados como defecto o cambio de alcance. La sensibilidad del antifraude está ajustada con los casos de la Beta. El diseño de `[MOD-03]`, `[MOD-09]` y `[MOD-10]` cubre los 9 RF, incluido el flujo de apelaciones que sustituye el procedimiento manual de la cláusula 11 |
 | 3.2 | Módulos MOD-03, MOD-09 y MOD-10 | RF-23 y RF-24 (`#48`, `#49`), RNF-15 (`#50`); RF-05 a RF-08 (`#16` a `#19`); RF-09 a RF-11 (`#20` a `#22`) | Los 9 RF están implementados con pruebas. Se rechaza todo archivo de material de 100 MB o más en menos de 2 s y antes de completar la transferencia. Cada tipo de apelación (`RF-06`, `RF-07`) y el acceso confidencial del administrador (`RF-08`, `RNF-17`) cumplen sus criterios |
 | 3.3 | Integración de la pasarela `RI-03` | RF-09 a RF-11; RNF-05 (`#27`); RSG-15 (`#74`) | El acuerdo y sandbox de `RI-03` están verificados desde el cierre de `#96 [ACT-14]` (23 de abril de 2027). El pago redirige a la pasarela con el valor exacto, la transacción aprobada habilita el acceso y la rechazada no genera cargos duplicados. La comisión se calcula y se desglosa, y se prueba con casos límite. El historial de pagos, comisiones y dispersiones es consultable. Toda comunicación con datos sensibles usa TLS 1.3 |
-| 3.4 | Verificación integral y regresión | 36 RF; RNF-01 a RNF-18; RSG-03, RSG-08 | El informe muestra el cumplimiento del 100 % de los criterios de los 36 RF, incluidos los criterios diferidos de la sección C, y la medición de los RNF según la sección B. Hay pruebas de carga con la concurrencia máxima del Plan de Beta. No hay defectos bloqueantes ni mayores abiertos |
+| 3.4 | Verificación integral y regresión | 36 RF; RNF-01 a RNF-18; RSG-03, RSG-08 | El informe muestra el cumplimiento del 100 % de los criterios de los 36 RF, incluidos los criterios diferidos de la sección C, y la medición de los RNF según la sección B. Las cinco pruebas de carga de M4 cumplen el protocolo de `#24 [RNF-02]` de la sección B. No hay defectos bloqueantes ni mayores abiertos |
 | 3.5 | Versión final validada | 36 RF; RNF-07 (`#29`), RNF-08 (`#30`), RNF-09 (`#31`) | Los Usuarios Selectos validan la Versión Final: 36 de 36 HU resueltas, puntaje promedio ≥ 80 en la encuesta SUS, tasa de éxito en tareas principales > 80 % y ≥ 85 % de usuarios de cada perfil con 4 o 5 estrellas tras 1 hora de uso |
 | 4.1 | Documentación técnica y de usuario | RNF-12 (`#34`) | El 100 % de los módulos tiene documentación técnica actualizada. Hay manual de usuario por cada tipo de usuario, guía de despliegue y operación, listado de licencias de terceros (cláusula 15.4) y traspaso de las cuentas de los Servicios Externos (cláusula 6.5) |
 | 4.2 | Acta de aceptación y cierre | 36 RF; 18 RNF | Acta firmada con 36 de 36 HU resueltas y los defectos menores listados, con la cesión de derechos patrimoniales (cláusula 15.1) y la fecha de inicio de la garantía (cláusula 18.1). Se documentan las lecciones aprendidas |
@@ -457,24 +457,24 @@ M3 es la verificación de la Beta (EDT 2.5) y M4 la de la Versión Final (EDT 3.
 
 | RNF (issue) | Umbral | Método de verificación | Hito |
 |---|---|---|---|
-| RNF-01 (`#23`) | Carga de página ≤ 2 s con descarga > 20 Mbps | Medición de carga de las páginas principales de cada tipo de usuario | M3, M4 |
-| RNF-02 (`#24`) | Respuesta ≤ 2 s (percentil 95) y errores de servidor < 1 % al escalar | M3: prueba con la concurrencia máxima acordada en el Plan de Beta. M4: prueba de carga según MED-02. Cada una de las cinco repeticiones debe sostener ≥ 500 usuarios concurrentes durante 30 minutos, con 80 % en examen y 20 % en consultas. | M3, M4 |
-| RNF-03 (`#25`) | Disponibilidad mensual ≥ 99,9 % sin mantenimientos programados | Monitoreo configurado en M3; medición durante la Beta y las pruebas (cláusula 7.4) | M3 (configuración), M4 (medición del período) |
-| RNF-04 (`#26`) | MTBF ≥ 1000 h; MTTR < 43 min | Registro de incidentes desde la Beta y simulacros de falla y recuperación antes de M4 (cláusula 7.4) | M3 (registro), M4 (simulacros) |
-| RNF-05 (`#27`) | 100 % de las comunicaciones con datos sensibles en TLS 1.3 | Revisión de la configuración TLS de todos los puntos de acceso | M3, M4 |
-| RNF-06 (`#28`) | 100 % de inicios de sesión con 2FA (`RI-04`) | Pruebas de inicio de sesión por tipo de cuenta | M3, M4 |
-| RNF-07 (`#29`) | SUS promedio ≥ 80 | Encuesta SUS a los Usuarios Selectos | M4 |
-| RNF-08 (`#30`) | Éxito en tareas principales > 80 % | Prueba de usabilidad con tareas principales por tipo de usuario | M4 |
-| RNF-09 (`#31`) | ≥ 85 % con 4 o 5 estrellas tras 1 hora | Encuesta automática de `RF-04` a los Usuarios Selectos | M4 |
-| RNF-10 (`#32`) | 100 % WCAG 2.1 AA y 100 % de instrucciones sonoras con texto | Auditoría de accesibilidad y validación con una persona con discapacidad | M3, M4 |
-| RNF-11 (`#33`) | Flujos críticos sin fallos bloqueantes en Chromium, Firefox y Safari | Pruebas de los flujos críticos en los tres navegadores | M3, M4 |
-| RNF-12 (`#34`) | Complejidad ciclomática ≤ 12; 100 % de módulos documentados | Análisis estático en CI; revisión de la documentación | M3 (complejidad), M4 (documentación) |
-| RNF-13 (`#43`) | ≤ 3 clics hasta ver titular, certificación, fecha y vigencia | Prueba del flujo de verificación de la empresa | M3, M4 |
-| RNF-14 (`#44`) | Códigos únicos (0 colisiones); rechazo del 100 % de códigos alterados o inexistentes | Pruebas de emisión y de verificación con códigos alterados | M3, M4 |
-| RNF-15 (`#50`) | Aceptar archivos de material < 100 MB. Rechazar archivos ≥ 100 MB en < 2 s, antes de completar la transferencia. | Probar archivos por debajo, justo en el límite y por encima de 100 MB, con registro del tiempo y los bytes transferidos. | M4 |
-| RNF-16 (`#63`) | Sobrecarga del antifraude ≤ 300 ms; total < 2 s | Medición con y sin antifraude desde el primer prototipo integrado | M3, M4 |
-| RNF-17 (`#64`) | 100 % de accesos no autorizados a registros antifraude rechazados y 100 % de accesos registrados | Pruebas de control de acceso por rol | M3, M4 |
-| RNF-18 (`#65`) | Pérdida máxima de respuestas ≤ 5 s | Pruebas de desconexión simulada | M3, M4 |
+| `#23 [RNF-01]` | Carga de página ≤ 2 s con descarga > 20 Mbps | Medición de carga de las páginas principales de cada tipo de usuario | M3, M4 |
+| `#24 [RNF-02]` | Respuesta ≤ 2 s (percentil 95) y errores de servidor < 1 % al escalar | En M3 se prueba con la concurrencia máxima acordada en el Plan de Beta. En M4 se hacen cinco repeticiones. Cada una debe sostener ≥ 500 usuarios concurrentes durante 30 minutos, con 80 % en examen y 20 % en consultas, y cumplir ambos umbrales. | M3, M4 |
+| `#25 [RNF-03]` | Disponibilidad mensual ≥ 99,9 % sin mantenimientos programados | Monitoreo configurado en M3; medición durante la Beta y las pruebas (cláusula 7.4) | M3 (configuración), M4 (medición del período) |
+| `#26 [RNF-04]` | MTBF ≥ 1000 h y MTTR < 43 minutos por incidente | Registro de incidentes desde la Beta y simulacros de falla y recuperación antes de M4 (cláusula 7.4) | M3 (registro), M4 (simulacros) |
+| `#27 [RNF-05]` | 100 % de las comunicaciones con datos sensibles en TLS 1.3 | Revisión de la configuración TLS de todos los puntos de acceso | M3, M4 |
+| `#28 [RNF-06]` | 100 % de inicios de sesión en cuentas protegidas con 2FA (`RI-04`) | Se prueban todas las vías de inicio de sesión en cuentas protegidas. Esto incluye todas las cuentas humanas: candidato, administrador, organismo de certificación, institución educativa y empresa externa. | M3, M4 |
+| `#29 [RNF-07]` | SUS promedio ≥ 80 | El Cliente designa al menos una persona por cada tipo de usuario (cláusula 13.1.b). Tras completar las tareas de M4, se recoge una encuesta SUS completa por Usuario Selecto y se calcula el promedio de sus puntajes individuales. El informe registra cuántos respondieron por perfil. | M4 |
+| `#30 [RNF-08]` | Éxito en tareas principales > 80 % | Se observan las tareas de 8.2 y las incorporadas a cada perfil en el Incremento 2, como publicar material de estudio (institución educativa), presentar apelaciones (candidato) y resolverlas (administrador). Se registra el resultado de cada tarea y se divide el número de tareas completadas con éxito por el total de tareas asignadas. Se reporta el resultado global y por perfil. | M4 |
+| `#31 [RNF-09]` | ≥ 85 % por perfil con 4 o 5 estrellas tras 1 hora | Encuesta automática de `RF-04` a los Usuarios Selectos | M4 |
+| `#32 [RNF-10]` | 100 % WCAG 2.1 nivel AA y 100 % de instrucciones sonoras con texto | Evaluación de accesibilidad y validación con una persona con discapacidad | M3, M4 |
+| `#33 [RNF-11]` | Flujos críticos sin fallos bloqueantes en Chromium, Firefox y Safari | Pruebas de los flujos críticos en los tres navegadores | M3, M4 |
+| `#34 [RNF-12]` | Complejidad ciclomática ≤ 12; 100 % de módulos documentados | Análisis estático en CI; revisión de la documentación | M3 (complejidad), M4 (documentación) |
+| `#43 [RNF-13]` | ≤ 3 clics hasta ver titular, certificación, fecha y vigencia | Prueba del flujo de verificación de la empresa | M3, M4 |
+| `#44 [RNF-14]` | Códigos únicos (0 colisiones); rechazo del 100 % de códigos alterados o inexistentes | Pruebas de emisión y de verificación con códigos alterados | M3, M4 |
+| `#50 [RNF-15]` | Aceptar archivos de material < 100 MB. Rechazar archivos ≥ 100 MB en < 2 s, antes de completar la transferencia. | Probar archivos por debajo, justo en el límite y por encima de 100 MB, con registro del tiempo y los bytes transferidos. | M4 |
+| `#63 [RNF-16]` | Sobrecarga del antifraude ≤ 300 ms; total < 2 s | Desde el primer prototipo, emparejar mediciones con y sin antifraude por tipo de operación (carga inicial o transición) y escenario. Registrar máximos y excedencias. La aceptación exige cero excedencias de ambos límites. | M3, M4 |
+| `#64 [RNF-17]` | 100 % de accesos no autorizados a registros antifraude rechazados y 100 % de accesos registrados | Pruebas de control de acceso por rol | M3, M4 |
+| `#65 [RNF-18]` | Pérdida máxima de respuestas ≤ 5 s | Pruebas de desconexión simulada | M3, M4 |
 
 ## C. Criterios diferidos de la Beta (cláusula 11.4)
 
@@ -495,27 +495,27 @@ Estos criterios dependen de `[MOD-09]` o de `[MOD-10]`, que se entregan en el In
 
 # ANEXO 2 — Trazabilidad entre riesgos y cláusulas
 
-Nivel = probabilidad × impacto (`05a`, sección 2.4). Los riesgos sin número de issue aún no se han creado en GitHub y se citan por su código.
+Nivel = probabilidad × impacto (`05a`, sección 2.4).
 
 | Riesgo | Nivel | Cláusulas que lo tratan |
 |---|---|---|
-| RSG-01 `#66` Falsos positivos o fraudes no detectados del antifraude | 6 (alto) | 9.2, 11 |
-| RSG-02 `#67` El navegador no permite impedir el cambio de pestaña | 6 (alto) | 9.1 |
-| RSG-03 Picos de carga en fechas de examen | 6 (alto) | 6.4, 9.7, Anexo 1 (`RNF-02`, `RNF-03`) |
-| RSG-04 Retraso o cambio de condiciones de un proveedor externo | 6 (alto) | 10.1 a 10.4, 19.4 |
-| RSG-05 Estimaciones optimistas que impiden llegar a la beta con el 70 % de las HU | 6 (alto) | 8, 14.4, 19.4 |
-| RSG-06 `#68` Pérdida de conexión durante el examen | 6 (alto) | 9.6 |
-| RSG-07 Calificaciones injustas de respuestas abiertas por la IA | 6 (alto) | 9.3, 11 |
-| RSG-08 `#69` El antifraude supera los 300 ms | 4 (medio) | 9.7, Anexo 1 (`RNF-16`) |
-| RSG-09 `#71` Fuga o acceso indebido a imágenes y registros biométricos | 3 (medio) | 16, 17 |
-| RSG-10 Costo por uso de las APIs externas supera el presupuesto | 4 (medio) | 5.1, 6 |
-| RSG-11 `#72` Cambios de alcance después de aprobada la línea base | 4 (medio) | 12 |
-| RSG-12 `#70` La cámara o los permisos del navegador fallan | 4 (medio) | 9.4 |
-| RSG-13 `#73` Candidatos con discapacidad no pueden hacer los gestos | 4 (medio) | 9.5, 13.1.b |
-| RSG-14 Conocimiento concentrado en pocas personas del equipo | 4 (medio) | 14.3, 19.4 |
-| RSG-15 `#74` Errores en comisiones o dispersión de pagos | 3 (medio) | 10.6 |
-| RSG-16 Oportunidad: SDK maduros de reconocimiento facial y de movimiento | 4 (medio) | 10.5 |
-| RSG-17 Oportunidad: librería de componentes React accesibles | 4 (medio) | 10.5 |
+| `#66 [RSG-01]` Falsos positivos o fraudes no detectados del antifraude | 6 (alto) | 9.2, 11 |
+| `#67 [RSG-02]` El cliente o el organismo rechaza el alcance de la supervisión, o un navegador omite una pérdida de foco | 6 (alto) | 9.1 |
+| `#79 [RSG-03]` Picos de carga en fechas de examen | 6 (alto) | 6.4, 9.7, Anexo 1 (`RNF-02`, `RNF-03`) |
+| `#80 [RSG-04]` Retraso o cambio de condiciones de un proveedor externo | 6 (alto) | 10.1 a 10.4, 19.4 |
+| `#75 [RSG-05]` Estimaciones optimistas que impiden llegar a la beta con el 70 % de las HU | 6 (alto) | 8, 14.4, 19.4 |
+| `#68 [RSG-06]` Pérdida de conexión durante el examen | 6 (alto) | 9.6 |
+| `#76 [RSG-07]` Calificaciones injustas de respuestas abiertas por la IA | 6 (alto) | 9.3, 11 |
+| `#69 [RSG-08]` El antifraude supera los 300 ms | 4 (medio) | 9.7, Anexo 1 (`RNF-16`) |
+| `#71 [RSG-09]` Fuga o acceso indebido a imágenes y registros biométricos | 3 (medio) | 16, 17 |
+| `#77 [RSG-10]` Costo por uso de las APIs externas supera el presupuesto | 4 (medio) | 5.1, 6 |
+| `#72 [RSG-11]` Cambios de alcance después de aprobada la línea base | 4 (medio) | 12 |
+| `#70 [RSG-12]` La cámara o los permisos del navegador fallan | 4 (medio) | 9.4 |
+| `#73 [RSG-13]` Candidatos con discapacidad no pueden hacer los gestos | 4 (medio) | 9.5, 13.1.b |
+| `#81 [RSG-14]` Conocimiento concentrado en pocas personas del equipo | 4 (medio) | 14.3, 19.4 |
+| `#74 [RSG-15]` Errores en comisiones o dispersión de pagos | 3 (medio) | 10.6 |
+| `#78 [RSG-16]` Oportunidad: SDK maduros de reconocimiento facial y de movimiento | 4 (medio) | 10.5 |
+| `#82 [RSG-17]` Oportunidad: librería de componentes React accesibles | 4 (medio) | 10.5 |
 
 ---
 
@@ -526,8 +526,8 @@ La diap. 38 de la clase propone cinco puntos para revisar cualquier contrato de 
 | Punto de la diap. 38 | Dónde se cumple |
 |---|---|
 | El proveedor tiene la **capacidad** de cumplir los requisitos | Cláusula 14.2 (declaración de capacidad); 14.3 y 14.4 (equipo y estimación, RSG-14 y RSG-05); Anexo 1, EDT 1.1 (PMP y cronograma aprobados) y 1.3 (acuerdos con proveedores) |
-| Los requisitos son **coherentes** y cubren las necesidades del usuario | Cláusula 1.2 (Línea Base de 36 RF y 18 RNF); 3.3 (prelación entre documentos); 3.4 (declaración del Cliente y vía para ambigüedades); 9 (requisitos con limitaciones técnicas, como el bloqueo de pestaña); Anexo 1, módulos y secciones A y B |
-| Hay procedimientos para manejar **cambios** en los requisitos y para **escalar problemas** | Cláusula 12 (control de cambios, RSG-11); 13.4 (escalamiento en tres niveles); 22 (mediación y arbitraje) |
+| Los requisitos son **coherentes** y cubren las necesidades del usuario | Cláusula 1.2 (Línea Base de 36 RF y 18 RNF); 3.3 (prelación entre documentos); 3.4 (declaración del Cliente y vía para ambigüedades); 9 (requisitos con limitaciones técnicas, como la detección de pérdida de foco); Anexo 1, módulos y secciones A y B |
+| Hay procedimientos para manejar **cambios** en los requisitos y para **escalar problemas** | Cláusula 12 (control de cambios, RSG-11); 13.4 (escalamiento en tres niveles); 22 (conciliación y arbitraje) |
 | Están definidas la **cooperación**, la **propiedad**, la **garantía**, los **derechos de autor** y la **confidencialidad** | Cláusula 13 (cooperación del Cliente); 15 (propiedad y derechos de autor); 18 (garantía); 16 y 17 (confidencialidad y datos personales, Ley 1581 de 2012) |
 | Existen **criterios y procedimientos de aceptación** | Cláusula 7 (procedimiento y plazos); 8 (aceptación de la Beta); 11 (contingencia de la Beta); Anexo 1, secciones A, B y C (criterios por entregable) |
 

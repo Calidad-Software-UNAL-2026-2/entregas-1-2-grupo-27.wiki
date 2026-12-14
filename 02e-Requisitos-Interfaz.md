@@ -1,9 +1,6 @@
 # Paso 2.5 — Requisitos de Interfaz
 
-_Interacciones con otros sistemas o servicios mencionados o inferidos
-(APIs, pasarelas de pago, servicios de notificación, etc.). Conforme a
-`EXC-01`, estos servicios externos se documentan aquí como interfaces y
-no como actores en `02b-Actores`._
+Por indicación del docente, los servicios externos se modelan como interfaces y no como actores. Los cinco perfiles de usuario se describen en [[02b-Actores]].
 
 | ID | Sistema/Servicio externo | Tipo de interacción | Justificación/Origen |
 |---|---|---|---|

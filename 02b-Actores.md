@@ -1,12 +1,9 @@
 # Paso 2.1 — Actores
 
-_Identificar los actores/roles mencionados o inferibles del modelo verbal
-y de la extensión del Paso 1._
-
 | Actor/Rol | Descripción | Mencionado explícitamente / Inferido |
 |---|---|---|
-| Estudiante/persona a certificar “Candidatos” | La persona que se va a certificar, a nombre de quien se va a generar un certificado | Explicito en los requisitos funcionales |
-| Administrador de la página | Persona/personas que tiene acceso total a el sistema de software de la pagina que gestiona el acceso, permisos, realiza evaluaciones a la pagina, y resuelve los problemas tecnicos que manifiesten otros usuarios etc | Explicito en requisitos funcionales |
-| Organismos de certificacion | Entidad que realiza examenes y certificaciones, ej universidades, empresas de certificaciones técnicas | Explicito en requisitos funcionales |
-| Entidades de Educacion | Estas entidades no generan los examenes, aportan contenido de estudio para apoyar a los estudiantes que se buscan certificar, pero no generan certificados ni examenes |  Explicito en requisitos funcionales |
-| Empresa externa | Entidades externas que desean verificar la autenticidad de las certificaciones generadas por la plataforma | Explicito en requisitos funcionales |
+| Candidato | Persona que presenta el examen y recibe el certificado si aprueba. | Explícito en los requisitos funcionales |
+| Administrador | Gestiona el acceso y los permisos, supervisa el funcionamiento de la plataforma y atiende problemas técnicos. | Explícito en los requisitos funcionales |
+| Organismo de certificación | Entidad que prepara exámenes y expide certificaciones, como una universidad o una empresa de certificación técnica. | Explícito en los requisitos funcionales |
+| Institución educativa | Entidad que publica materiales de estudio para apoyar la preparación de los candidatos. | Explícito en los requisitos funcionales |
+| Empresa externa | Entidad que verifica la autenticidad de los certificados generados por la plataforma. | Explícito en los requisitos funcionales |

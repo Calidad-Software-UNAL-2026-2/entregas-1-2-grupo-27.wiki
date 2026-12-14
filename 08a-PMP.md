@@ -1,14 +1,15 @@
-# Paso 8.2 — Plan de Gestión del Proyecto (PMP) de ProCertify
+# Entrega 2 · Paso 6 — Plan de Gestión del Proyecto (PMP) de ProCertify — v2.0
 
 ## Historial de revisiones
 
-| Versión | Fecha de entrega prevista | Entrega | Consolida | Descripción |
-|---|---|---|---|---|
-| v1.0 | 2026-12-14 | Entrega 1 | @jangelz-unal | Versión inicial consolidada de la Entrega 1 |
+| Versión | Fecha de entrega prevista | Entrega | Consolida | Revisa | Secciones que cambiaron y motivo |
+|---|---|---|---|---|---|
+| v1.0 | 2026-12-14 | Entrega 1 | @jangelz-unal | @saandrader19 | Versión inicial consolidada de la Entrega 1 |
+| v2.0 | 2026-12-14 | Entrega 2 | @jangelz-unal | @saandrader19 | 5.1.2: integra E2 y control de versiones; 5.2–5.3: referencias y términos de calidad; 5.4, 5.4.2, 5.4.4 y 5.4.5: PDCA, tres prácticas, herramientas y aceptación informada por medidas; 5.5.2.2–5.5.2.4: calendario de revisión, capacidad y necesidad simulada de 30 h sujeta a aprobación si se ejecuta el piloto; 5.6 y 5.6.1–5.6.6: trazabilidad, cambios, controles de calidad y proveedores; 5.8 y 5.8.4–5.8.9: registros, 4 CAR/8 MED, 3 medidas de uso, 9 KPI, compuerta RNF y cambios de Actuar en 07d; 5.10: soportes, revisión cruzada y brechas actualizadas. Se cierra la integración documental de medición y mejora. |
 
 **Identificación:** ProCertify, grupo 27, Calidad de Software, Universidad Nacional de Colombia, sede Medellín, período 2026-2. Responsable de consolidación: Juan Pablo Angel. Revisor: Samuel Andrade (@saandrader19).
 
-**Versión v1.0.** Plan de Gestión del Proyecto para la Entrega 1 del 14 de diciembre de 2026. El contrato se presenta como propuesta académica.
+**Versión v2.0.** Actualización del PMP para la Entrega 2 del 14 de diciembre de 2026. Integra el plan de calidad y conserva la v1.0 en el historial.
 
 El índice sigue la numeración y los títulos en español de la cláusula 5 de ISO/IEC/IEEE 16326:2009 según el índice iTeh/SIST. El cotejo contra el texto íntegro de esa edición figura entre las brechas. Los estados expresan cobertura documental de la planificación: **Cubierta**, **Cubierta parcialmente (brecha)**, **No aplica** o **Supuesto declarado**. No certifican conformidad normativa ni ejecución del producto.
 
@@ -64,7 +65,7 @@ Detalle: [[06a-Intro-Estimacion]], [[06b-Presupuesto-Curva-S]] y [[08b-Contrato]
 ### 5.1.2 Evolución del plan
 
 **Estado: Cubierta.**
-La v1.0 integra la Entrega 1; la v2.0 incorporará medición de calidad y mejora continua de la Entrega 2 sobre la misma página, conservando el historial.
+La v1.0 integra la Entrega 1; esta v2.0 incorpora la medición de calidad y mejora continua de la Entrega 2 sobre la misma página de destino, conservando el historial.
 Durante el proyecto, la revisión semanal y las compuertas M1–M4 podrán producir actualizaciones justificadas de alcance, fechas, recursos y costos.
 Los cambios conservarán su motivo y aprobación en issues y versiones; los compromisos contractuales se ajustarán por escrito con el cliente. La revisión por pares precede al cierre de cada versión académica.
 Detalle: [[03a-Mapa-Procesos-Caracterizacion]], [[06a-Intro-Estimacion]] y [[08b-Contrato]], cláusula 12; plan de revisión cruzada en [[Home]].
@@ -77,12 +78,13 @@ El tailoring usa ISO/IEC/IEEE 12207:2017 y el White Paper CMMI de 2006 del curso
 
 > Fuente: ISO/IEC/IEEE 12207:2017(E), *Systems and software engineering — Software life cycle processes*, texto oficial en inglés; las traducciones al español son del equipo. (6.1.1, pp. 24–26; 6.3.1, pp. 38–40; 6.4.8, pp. 79–82; 6.4.9, pp. 82–85).
 
-La rúbrica E1 y los requisitos definen el alcance de esta consolidación.
-Detalle: [[05a-Intro-Gestion-Riesgos]], [[06a-Intro-Estimacion]], [[07a-Aplicacion-Normativa]], [[07c-Proceso-Integracion]], [[07d-Proceso-Verificacion]] y [[07e-Proceso-Adquisicion]].
+Las rúbricas E1 y E2 (Paso 6, §2.4 y §2.6) y los requisitos definen el alcance de esta consolidación. Para calidad se usan el modelo ISO/IEC 25010:2011 y los catálogos ISO/IEC 25023:2016 (producto) e ISO/IEC 25022:2016 (uso), según las fichas y los códigos declarados en [[E2-01a-Seleccion-Caracteristicas]] y [[E2-02a-Calidad-En-Uso]]. E2-03b/c/d aporta GQM y KPI; E2-04a el PDCA simulado; E2-05a las prácticas continuas.
+Detalle: [[05a-Intro-Gestion-Riesgos]], [[06a-Intro-Estimacion]], [[07a-Aplicacion-Normativa]], [[07c-Proceso-Integracion]], [[07d-Proceso-Verificacion]], [[07e-Proceso-Adquisicion]], [[E2-01a-Seleccion-Caracteristicas]], [[E2-02a-Calidad-En-Uso]], [[E2-03b-KPI-Integracion]], [[E2-03c-KPI-Verificacion]], [[E2-03d-KPI-Adquisicion]], [[E2-04a-Ciclo-PDCA]] y [[E2-05a-Practicas-Mejora-Continua]].
 
 ## 5.3 Definiciones
 
 **Estado: Cubierta.**
+CAR-01–CAR-04 identifica características de producto; MED-01–MED-08, sus medidas. GQM relaciona objetivo, preguntas y métricas; KPI mide desempeño del proceso; PDCA significa Planificar, Hacer, Verificar y Actuar. DRE es eficacia de eliminación de defectos y complementa KPI-VER-2. CAR de CMMI significa análisis y resolución de causas y se distingue de los issues de características `[CAR]`.
 RF identifica un requisito funcional expresado como HU; RNF, una obligación de calidad con métrica y umbral; RI, una interfaz; RSG, un riesgo; ACT, una actividad; M1–M4, hitos.
 EDT descompone entregables; FPA mide tamaño funcional en PF; PERT estima duración y dispersión; CPM identifica holguras y ruta crítica; VME sustenta la contingencia monetaria.
 C es costo estimado, Rc contingencia y Rg reserva de gestión. Una HU resuelta en beta cumple los criterios verificables en ese incremento; los diferidos del Anexo 1 C siguen obligatorios en M4. Verificar requisitos y validar uso son decisiones distintas.
@@ -90,10 +92,10 @@ Detalle: [[06a-Intro-Estimacion]], [[06b-Presupuesto-Curva-S]] y [[08b-Contrato]
 
 ## 5.4 Contexto del proyecto
 
-**Estado: Cubierta parcialmente (brecha).**
-La Entrega 1 presenta la propuesta de una consultora en el escenario de licitación. El docente representa al cliente en el escenario académico.
+**Estado: Cubierta.**
+La Entrega 1 prepara la propuesta de una consultora. La rúbrica E2 sitúa la revisión de calidad en un escenario de licitación ganada e inicio de ejecución; esa premisa académica no acredita adjudicación real ni construcción del sistema. El docente representa al cliente.
 El equipo de cuatro personas adapta 15 procesos de ciclo de vida a una plataforma de microservicios dependiente de seis interfaces externas.
-El marco incluye organización, infraestructura, aceptación y métodos; la mejora continua queda parcialmente cubierta hasta integrar la Entrega 2 en v2.0.
+El marco incluye organización, infraestructura, aceptación, métodos y mejora continua. Esta v2.0 planifica medición y respuesta a desviaciones; los resultados del PDCA son simulados.
 Detalle: [[03a-Mapa-Procesos-Caracterizacion]], [[04c-Modelo-Ciclo-Vida]] y [[08b-Contrato]].
 
 ### 5.4.1 Modelo de procesos
@@ -106,11 +108,12 @@ Detalle: [[03a-Mapa-Procesos-Caracterizacion]], [[04c-Modelo-Ciclo-Vida]] y [[07
 
 ### 5.4.2 Plan de mejora de procesos
 
-**Estado: Cubierta parcialmente (brecha).**
-Las revisiones cruzadas, el registro de anomalías y las acciones correctivas permiten detectar problemas de los procesos desde la Entrega 1.
-Se priorizan integración, verificación y adquisición por requisitos de calidad, riesgos y ruta crítica; adquisición se justifica por exposición a proveedores, aunque tenga cero horas en ruta crítica.
-Los objetivos, KPI y el ciclo de mejora se integran en la v2.0 de la Entrega 2. Los escenarios de mejora son simulados.
-Detalle: [[07a-Aplicacion-Normativa]], [[07c-Proceso-Integracion]], [[07d-Proceso-Verificacion]] y [[07e-Proceso-Adquisicion]].
+**Estado: Cubierta.**
+La mejora se gobierna con los nueve KPI de integración, verificación y adquisición: una alerta abre análisis, acción con responsable/plazo y comprobación; los problemas persistentes o críticos se abordan mediante PDCA. Las tres prácticas permanentes son CI con pruebas de integración contra la especificación de la interfaz y regresión (técnica, 6.4.8), revisión por pares de código y casos RNF (técnica, 6.4.9) y revisión quincenal de proveedores con retrospectiva basada en KPI (gestión, 6.1.1). Danna, Samuel Gutierrez y Samuel Andrade coordinan respectivamente esos procesos; Juan Pablo incorpora las decisiones al PMP.
+El ciclo simulado se dispara al validar la beta en ACT-12 (semana 13): KPI-VER-2 = 8/(32+8) = 20 %, superior a la alerta >15 %, con un escape crítico. Ishikawa y cinco porqués proponen una causa controlable: revisión general sin cobertura mínima por categoría ni aprobación registrada por lote, apoyada en automatización y mocks insuficientes. El 15 % es un umbral de gestión; sin serie histórica no se afirma variación estadística especial.
+Planificar prepara lista, revisión independiente y CI realista; Hacer pilota MOD-03 en semanas 14–19; Verificar compara el 20 % inicial con 1/(11+1) = 8,3 %, meta ≤10 % y cero críticos. La cohorte piloto es independiente y no se suma otra vez al cierre integral. KPI-VER-1 = 22/22 = 100 % y KPI-VER-3 = 3/24 h = 12,5 % respaldan el resultado simulado, sin demostrar causalidad.
+Actuar formaliza en 07d y en este PMP la lista de seis categorías, la compuerta previa por lote y CI escalonada (5.4.4 y 5.8.9). La lista v1.1 añade vista previa de multimedia cerca de 100 MB, comprobación de que una confirmación repetida genera un solo cobro y una sola dispersión, conciliación de pagos y confidencialidad de apelaciones. Al cerrar ACT-22 se confirma el desempeño en los diez módulos; si los escapes superan 15 % o aparece un crítico, se propone PDCA #2 sobre reglas financieras/legales y regresión de extremo a extremo. Todo el ciclo y sus 30 h adicionales son simulados; su ejecución requiere control de cambios (5.6.2).
+Detalle: [[E2-03b-KPI-Integracion]], [[E2-03c-KPI-Verificacion]], [[E2-03d-KPI-Adquisicion]], [[E2-04a-Ciclo-PDCA]] y [[E2-05a-Practicas-Mejora-Continua]].
 
 ### 5.4.3 Plan de infraestructura
 
@@ -123,18 +126,18 @@ Detalle: [[03a-Mapa-Procesos-Caracterizacion]], [[06a-Intro-Estimacion]], [[06b-
 ### 5.4.4 Métodos, herramientas y técnicas
 
 **Estado: Cubierta.**
-La solución empleará microservicios Java/Python, React y SQL, con contratos de interfaz y pruebas automatizadas en integración continua.
+La solución empleará microservicios Java/Python, React y SQL, con contratos de interfaz y pruebas automatizadas en integración continua. Se incorporan la revisión de accesibilidad WCAG 2.1 AA, las pruebas automatizadas con Selenium en Chromium, Firefox y Safari y los mocks con latencia de 200–600 ms, errores y microcortes. El chequeo rápido de Chromium/accesibilidad corre en cada PR (objetivo ~5 min); la matriz completa y red degradada, en develop y de noche. Esta ampliación surge del piloto y Actuar, sin atribuirla a la beta v1.0.
 FPA cuenta 64 funciones dentro de una única frontera; PERT y CPM separan días de duración de horas-persona; la curva S representa costo acumulado planificado.
 Wiki, issues, Milestones y Roadmap del Project #22 conservarán la trazabilidad. El libro de estimación conserva las votaciones y el consenso de Planning Poker.
-Detalle: [[06a-Intro-Estimacion]], [[06b-Presupuesto-Curva-S]] y [[07c-Proceso-Integracion]].
+Detalle: [[06a-Intro-Estimacion]], [[06b-Presupuesto-Curva-S]], [[07c-Proceso-Integracion]], [[E2-04a-Ciclo-PDCA]] y [[E2-05a-Practicas-Mejora-Continua]].
 
 ### 5.4.5 Plan de aceptación del producto
 
 **Estado: Cubierta.**
 El proveedor verificará y el cliente validará con usuarios selectos. M3 exige al menos 26 de 36 HU resueltas en beta, de las 27 planificadas, y una cuenta operativa de cada uno de los cinco tipos de usuario.
 Los criterios dependientes de MOD-09/MOD-10 de ocho HU se difieren expresamente a M4; las apelaciones beta tendrán revisión manual acordada y los pagos llegarán en el segundo incremento.
-M4 exige 36/36 HU y los RNF aplicables. El contrato fija revisión de cinco días hábiles colombianos para M1/M2 y diez para M3/M4, correcciones y actas; el silencio no significa aceptación y la condicional no causa pago.
-Detalle: [[02b-Actores]], [[04b-Declaracion-Alcance]] y [[08b-Contrato]], cláusulas 7, 8 y 11 y Anexo 1.
+M4 exige 36/36 HU y los RNF aplicables. Las ocho MED informan la verificación y las tres medidas en uso informan la validación; sus metas no sustituyen criterios contractuales ni autorizan aceptación automática. Los RNF no seleccionados en el catálogo siguen obligatorios. El contrato fija revisión de cinco días hábiles colombianos para M1/M2 y diez para M3/M4, correcciones y actas; el silencio no significa aceptación y la condicional no causa pago.
+Detalle: [[02b-Actores]], [[04b-Declaracion-Alcance]], [[08b-Contrato]], cláusulas 7, 8 y 11 y Anexo 1, [[E2-01a-Seleccion-Caracteristicas]] y [[E2-02a-Calidad-En-Uso]].
 
 ### 5.4.6 Organización del proyecto
 
@@ -238,21 +241,24 @@ Detalle: [[04b-Declaracion-Alcance]] y [[06a-Intro-Estimacion]], cronograma y ac
 La ruta crítica protegida es ACT-01→03→05→08→10→11→12→13→18→19→20→21→22→24, con 130 días hábiles nominales, diez de reserva final.
 La beta tiene media de 65 días, desviación estándar de 3,6056 días y plazo de 65 días. Su probabilidad de cumplir M3 es del 50 %. El cierre tiene media de trabajo de 120 días, plazo de 130 días y probabilidad del 97,38 % con la reserva consumible. La probabilidad se calcula con la media y la desviación estándar PERT de la ruta crítica, como en el ejemplo de clase (Gestión de Riesgos, diap. 42).
 Son aproximaciones de ruta, no de toda la red. El calendario nominal no descuenta festivos y supone disponibilidad del equipo y del cliente. M1/M2 se controlan por su vencimiento aunque una actividad tenga holgura global. El cronograma se presenta en la vista Roadmap del Project #22.
-Detalle: [[06a-Intro-Estimacion]] (cronograma y viabilidad de la beta).
+Se programa preparación del piloto en semanas 14–15, revisión de MOD-03 el 7 de mayo, verificación del 12 al 17 y validación el 20–21 de mayo; el Actuar simulado se formaliza después del 21 de mayo y antes de ACT-20. Las revisiones RNF de MOD-09/MOD-10 se programan antes de esa compuerta. El calendario único de proveedores se recoge en 5.6.6.
+Detalle: [[06a-Intro-Estimacion]] (cronograma y viabilidad de la beta) y [[E2-04a-Ciclo-PDCA]].
 
 #### 5.5.2.3 Asignación de recursos
 
-**Estado: Cubierta.**
+**Estado: Cubierta parcialmente (brecha).**
 Los paquetes distribuyen 3352 h entre cuatro personas y roles de gestión, arquitectura, construcción/integración, pruebas, infraestructura y cierre.
 Integración suma 480 h; el rol de verificación y validación suma 800 h. La carga por persona se comprueba diariamente y por semana, sin confundir coordinación con ejecución individual.
 El techo convencional deja 488 h de desarrollo sin asignar, pero la beta usa las 1920 h convencionales de tres meses; ese saldo semestral no demuestra capacidad disponible en cualquier actividad ni elimina precedencias.
-Detalle: [[06a-Intro-Estimacion]], cronograma PERT/CPM y [[06b-Presupuesto-Curva-S]].
+Para el piloto simulado se propone Samuel Andrade (26 h nuevas), con capacidad libre en semanas 16–19; Danna valida después de terminar ACT-17 (4 h nuevas). Samuel Gutierrez está ocupado 8 h/día en ACT-18 y no ejecuta ni firma ese piloto. Las 120 h de Juan Pablo en ACT-16 se redistribuyen en 100 h de construcción/diseño, 16 h de corrección inicial y 4 h de corrección del escape; la preparación usa horas existentes de ACT-13/15. Las 30 h nuevas requieren aprobación para ejecutar el piloto y se tramitan por control de cambios.
+Detalle: [[06a-Intro-Estimacion]], cronograma PERT/CPM, [[06b-Presupuesto-Curva-S]] y [[E2-04a-Ciclo-PDCA]].
 
 #### 5.5.2.4 Asignación de presupuesto
 
-**Estado: Supuesto declarado.**
+**Estado: Cubierta parcialmente (brecha).**
 El costo se distribuye por actividad y rol; las tarifas integran equipos, herramientas y administración ordinaria y se complementan con nube, APIs, respaldos, dominio y garantía.
 C = COP 206.120.000 incluye 128 h de garantía posterior; Rc = COP 12.181.000 monetiza 15 amenazas sin sumar oportunidades. La línea base es COP 218.301.000 y Rg suma COP 21.830.100. Para la oferta, el equipo adoptó como supuestos las probabilidades Baja = 10 %, Media = 30 % y Alta = 60 %, la reserva de gestión del 10 % de la línea base y el honorario del 10 % sobre el presupuesto total.
+La necesidad simulada de 30 h del piloto requiere valorar tarifas por rol, impacto en costo y fuente autorizada de financiación antes de ejecutarse. No se incorpora automáticamente al total de 3352 h, a C/Rc/Rg, a la curva S ni al precio contractual.
 La curva S semanal acumula la línea base y mantiene aparte el techo total de COP 240.131.100. Las tarifas internas son supuestos declarados. Las cotizaciones y el tratamiento tributario se confirmarán antes de firmar.
 Detalle: [[06b-Presupuesto-Curva-S]], libro de presupuesto y curva S.
 
@@ -261,7 +267,7 @@ Detalle: [[06b-Presupuesto-Curva-S]], libro de presupuesto y curva S.
 **Estado: Cubierta parcialmente (brecha).**
 La revisión semanal comparará avance aceptado, fechas, costos y riesgos frente a la línea base; M1–M4 sirven como compuertas contractuales.
 Las desviaciones producirán acciones con responsable y comprobación, manteniendo el plan anterior y aprobando los cambios que afecten compromisos.
-El control tiene procedimientos y fuentes previstos, pero la medición de calidad y mejora de procesos se completarán en v2.0. Actualmente no existen datos de ejecución que permitan afirmar desempeño real.
+El control integra medidas de producto y uso, nueve KPI de proceso y respuesta mediante prácticas/PDCA (5.6.5 y 5.8.7). Los supuestos de plazo se confirman antes del compromiso y los cambios de esfuerzo requieren aprobación. Los resultados del piloto son simulados.
 Detalle: [[03a-Mapa-Procesos-Caracterizacion]], [[06a-Intro-Estimacion]], [[06b-Presupuesto-Curva-S]] y [[08b-Contrato]].
 
 ### 5.6.1 Plan de gestión de requisitos
@@ -269,48 +275,52 @@ Detalle: [[03a-Mapa-Procesos-Caracterizacion]], [[06a-Intro-Estimacion]], [[06b-
 **Estado: Cubierta.**
 La línea base identifica 36 RF, 18 RNF y seis RI; los requisitos se relacionan con módulos, necesidades y pruebas de aceptación.
 Los RF tienen HU y criterios; los RNF conservan métricas y umbrales. La verificación entregará matriz hasta componente y prueba; el cambio de requisitos requiere evaluar alcance, horas, costo, fechas y riesgo.
+Los RNF se trazan a CAR/MED o a pruebas dedicadas; RNF-07/08/09 se interpretan como calidad en uso y RNF-11 como portabilidad/adaptabilidad, conservando sus obligaciones originales. MED-06 registra una necesidad implícita de firma de servidor, sin convertirla unilateralmente en un nuevo RNF contractual.
 Los proveedores externos se documentan como interfaces y no como actores adicionales. La ambigüedad entre documentos se resolverá con la prelación y el control de cambios del contrato, sin interpretación unilateral.
 Detalle: [[02b-Actores]], [[02c-Necesidades-Negocio]], [[02d-Necesidades-Interesados]], [[02e-Requisitos-Interfaz]] y [[08b-Contrato]], cláusulas 1, 3, 7 y 12.
 
 ### 5.6.2 Plan de control de cambios de alcance
 
-**Estado: Cubierta.**
+**Estado: Cubierta parcialmente (brecha).**
 RSG-11 trata las adiciones informales como una amenaza a plazo y presupuesto; cualquier solicitud se registrará antes de modificar la línea base.
 El equipo distinguirá defecto frente a requisito vigente de funcionalidad nueva y estimará impactos sobre EDT, actividades, costo y aceptación.
 Los cambios contractuales necesitan acuerdo escrito; si no se aprueban, permanece el compromiso anterior. Las correcciones obligatorias no se renombrarán como cambios para reducir los 36 RF del cierre.
-Detalle: [[04b-Declaracion-Alcance]], [[05a-Intro-Gestion-Riesgos]] y [[08b-Contrato]], cláusula 12.
+**Cambio sujeto a aprobación — piloto PDCA simulado.** registrar la necesidad adicional de 30 h: 26 h de Samuel Andrade (24 de verificación y 2 de clasificación/validación) y 4 h de validación de Danna. Juan Pablo consolida la solicitud con alcance, carga diaria, tarifas por rol, costo, financiación y efectos en hitos; Samuel Gutierrez verifica red/capacidad/presupuesto y los responsables técnicos sustentan el piloto. La capacidad libre y la holgura no financian trabajo. Antes de ejecutar, el equipo debe resolver la aprobación interna y obtener acuerdo escrito del cliente si cambia un compromiso contractual; mientras tanto se conserva la línea base fuente de 3352 h y el presupuesto vigente.
+Detalle: [[04b-Declaracion-Alcance]], [[05a-Intro-Gestion-Riesgos]], [[E2-04a-Ciclo-PDCA]] y [[08b-Contrato]], cláusula 12.
 
 ### 5.6.3 Plan de control del cronograma
 
 **Estado: Cubierta parcialmente (brecha).**
 Se revisarán semanalmente avance aceptado, dependencias, vencimientos y holguras; las actividades de integración y pruebas críticas requieren corrección oportuna de bloqueos.
 La beta conserva su exposición de 50 %: no se demostró un colchón de cuatro días con los paquetes disponibles sin romper dependencias o superar capacidad. La reserva de ACT-21 se ubica después de M3.
-Antes del compromiso se deben confirmar el calendario y la participación del cliente. Una desviación activa reasignación viable y cambio acordado; la contingencia monetaria no garantiza recuperar días.
+Antes del compromiso se deben confirmar el calendario y la participación del cliente. Una desviación activa reasignación viable y cambio acordado; la contingencia monetaria no garantiza recuperar días. Los KPI de preparación, resolución de incidentes y retrabajo anticipan bloqueos de ACT-10/11/19/20; la incorporación real del piloto y sus 30 h requiere comprobar carga y actualizar dependencias solo mediante cambio aprobado.
 Detalle: [[06a-Intro-Estimacion]] (viabilidad de la beta), [[06b-Presupuesto-Curva-S]] y [[07c-Proceso-Integracion]].
 
 ### 5.6.4 Plan de control del presupuesto
 
-**Estado: Supuesto declarado.**
+**Estado: Cubierta parcialmente (brecha).**
 El seguimiento semanal comparará horas y costo real con curva S y avance aceptado; gastar más no significa completar más trabajo.
 El consumo de contingencia tendrá riesgo y decisión asociados; Rg permanece separada de la línea base. El contrato de precio fijo distingue costos internos del precio cobrado al cliente.
+KPI-ADQ-3 contrasta gasto real con presupuesto acumulado al mismo corte (meta ≤100 %, alerta >110 % o proyección sobre presupuesto más contingencia); no se confunde con el tope contractual total. Las 30 h simuladas del piloto se presupuestarán solo tras decisión de cambio.
 Las APIs tienen alerta al 80 % del tope de COP 3.267.000 y bloqueo de nuevo consumo de pago adicional al 100 %, con ampliación por cambio aprobado y asignación contractual del exceso.
 Detalle: [[06b-Presupuesto-Curva-S]], [[07e-Proceso-Adquisicion]] y [[08b-Contrato]], cláusulas 5, 6 y 12.
 
 ### 5.6.5 Plan de aseguramiento de la calidad
 
-**Estado: Cubierta parcialmente (brecha).**
-En el control del proyecto se comprobará que los entregables cumplan requisitos, criterios del hito y procesos acordados antes de aceptar avance o causar pago.
-Los informes, trazabilidad y clasificación de defectos respaldarán decisiones; el control incluye latencia antifraude, seguridad, accesibilidad y calidad en uso según su hito aplicable.
-La v1.0 planifica pruebas y aceptación. La v2.0 consolida el plan de medición de calidad de la Entrega 2. El proceso de apoyo y la revisión objetiva se desarrollan en 5.8.6.
-Detalle: [[07d-Proceso-Verificacion]], [[08b-Contrato]], Anexo 1, y [[07a-Aplicacion-Normativa]].
+**Estado: Cubierta.**
+El control de calidad compara los entregables con los RF/RNF, las ocho MED de producto y las tres medidas de uso en el hito correspondiente; el tablero de nueve KPI permite detectar fallas de preparación, escape de defectos, retrabajo y desempeño de proveedores. La matriz de 5.8.7 resume responsables, momentos y criterios; las fichas E2 conservan GQM, fórmula, escala y datos operativos.
+Samuel Gutierrez consolida verificación; Danna integración y Samuel Andrade adquisición. Una alerta genera una acción trazable, y KPI-VER-2 activa análisis causal según 5.4.2. No se acepta avance sin evidencia ni se cambia un umbral para presentar cumplimiento; producto, uso y proceso se leen en conjunto para evitar mejoras aparentes por recortar pruebas.
+Se cierra la brecha documental de integración de E2. La revisión objetiva del cumplimiento y el seguimiento de las no conformidades se documentan según 5.8.6. Las mediciones y la mejora simulada no acreditan cumplimiento real ni causan pagos.
+Detalle: [[E2-01a-Seleccion-Caracteristicas]], [[E2-02a-Calidad-En-Uso]], [[E2-03b-KPI-Integracion]], [[E2-03c-KPI-Verificacion]], [[E2-03d-KPI-Adquisicion]] y [[E2-04a-Ciclo-PDCA]].
 
 ### 5.6.6 Planes de gestión de subcontratistas
 
 **Estado: Cubierta.**
 La adquisición cubre cinco servicios externos, con evaluación técnica, acuerdos, sandboxes y seguimiento del desempeño; RI-06 se excluye de contratación porque es cámara/navegador.
 Samuel Andrade coordina proveedores, Danna acepta técnicamente sandboxes y Samuel Gutierrez concilia consumo. Los acuerdos beta se requieren en M1; RI-03 se verifica al cierre de ACT-14, el 23-abr-2027, antes de ACT-19.
+El calendario único fija cortes ordinarios los viernes de semanas 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24 y 26, y extraordinarios en semana 13 (beta) y 25 (validación final). En 45 min se revisan proveedores (30) y los nueve KPI en retrospectiva (15), acordando 1–3 acciones con responsable/fecha. Los extraordinarios no reinician acumulados; las incidencias se cuentan desde el corte anterior. Semana 26 concilia consumo hasta M4 y traspasa acuerdos. Se mantiene control semanal de habilitación e intervención en menos de 48 h hábiles ante bloqueantes.
 Se prevén revisiones quincenales, alternativas para IA y antifraude, tratamiento de incumplimientos y traspaso de cuentas en M4. La dependencia externa no exonera automáticamente al proveedor principal.
-Detalle: [[07e-Proceso-Adquisicion]] y [[08b-Contrato]], cláusulas 6 y 10.
+Detalle: [[07e-Proceso-Adquisicion]], [[08b-Contrato]], cláusulas 6 y 10, [[E2-03d-KPI-Adquisicion]] y [[E2-05a-Practicas-Mejora-Continua]].
 
 ### 5.6.7 Plan de cierre del proyecto
 
@@ -333,7 +343,7 @@ Detalle: [[07c-Proceso-Integracion]], [[04b-Declaracion-Alcance]] y [[08b-Contra
 **Estado: Cubierta parcialmente (brecha).**
 Configuración, información, riesgos, supervisión, revisión y pruebas sostienen los dos incrementos mediante responsables, registros y compuertas.
 El mapa adapta estos procesos al equipo de cuatro personas: no se crean departamentos ni auditorías independientes ficticias.
-La v1.0 documenta la planificación y el mecanismo de revisión cruzada. El cotejo normativo figura en B-04. La medición y la mejora se integran en la v2.0.
+La v2.0 integra la medición y mejora de E2, documenta la revisión cruzada y declara en B-04 la brecha del cotejo normativo. Los controles formalizados por Actuar se distinguen de la revisión general de v1.0.
 Detalle: [[03a-Mapa-Procesos-Caracterizacion]], [[05a-Intro-Gestion-Riesgos]] y [[07a-Aplicacion-Normativa]].
 
 ### 5.8.1 Supervisión del proyecto y entorno de trabajo
@@ -365,7 +375,7 @@ Detalle: [[05a-Intro-Gestion-Riesgos]], registro RSG-01–RSG-17 y [[06b-Presupu
 **Estado: Cubierta.**
 El control abarca código, wiki, requisitos, contratos de interfaz, libros y manifiestos, preservando versiones y línea base aprobada de cada incremento.
 La integración prevé revisiones por pares y pruebas antes de fusionar, con etiquetas beta-rc y final-rc y trazabilidad hasta ACT, módulos, RF/RNF e interfaces.
-Todo cambio de alcance o análisis de riesgo conservará justificación; antes de entregar se comprobará correspondencia entre versión, pruebas y compromisos. El historial del PMP distinguirá v1.0 de la actualización v2.0.
+Todo cambio de alcance o análisis de riesgo conservará justificación; antes de entregar se comprobará correspondencia entre versión, pruebas y compromisos. El historial del PMP distingue v1.0 de esta actualización v2.0. Se versionan el inventario de interfaces, protocolos, matriz de casos, lista RF/RNF v1.1, resultados y decisiones de cambio. El historial de la página conserva la v1.0 y la revisión por pares de la Entrega 2.
 Detalle: [[03a-Mapa-Procesos-Caracterizacion]], [[07c-Proceso-Integracion]] y [[08b-Contrato]], cláusula 12.
 
 ### 5.8.5 Gestión de la información
@@ -373,29 +383,69 @@ Detalle: [[03a-Mapa-Procesos-Caracterizacion]], [[07c-Proceso-Integracion]] y [[
 **Estado: Cubierta.**
 La información narrativa se conservará en wiki; requisitos, riesgos y actividades, en issues; el cronograma, en Roadmap; estimaciones y costos, en libros e informes referenciados.
 Los resultados de integración/verificación incluirán versión, entorno y anomalías; los datos biométricos tendrán acceso restringido, registros de acceso y condiciones de retención y borrado previstas contractualmente.
+CAR/MED se conservarán en issues padre–hijo del Project #22 (vista Plan de Medición agrupada por padre, sin huérfanos); las medidas en uso, KPI, PDCA y prácticas, en la wiki. Cada registro de medición conservará corte, versión, entorno, fuente, numerador/denominador, responsable y condición real o simulada, con evidencia protegida cuando contenga datos sensibles.
 Las credenciales no se publicarán en los artefactos; el cierre transferirá documentación y acceso al cliente. Esta adaptación usa configuración y contrato, sin crear un proceso documental adicional separado.
 Detalle: [[03a-Mapa-Procesos-Caracterizacion]], [[07c-Proceso-Integracion]], [[07d-Proceso-Verificacion]] y [[08b-Contrato]], cláusulas 16 y 17.
 
 ### 5.8.6 Aseguramiento de la calidad
 
-**Estado: Cubierta parcialmente (brecha).**
+**Estado: Cubierta.**
 Como proceso de apoyo, 6.3.8 revisará objetivamente que artefactos y prácticas cumplan planes, normas y rúbrica, y seguirá las no conformidades hasta cierre; 5.6.5 usa esos resultados para controlar el proyecto.
 La independencia se adapta a revisión por un integrante distinto del autor y controles automáticos; no existe un equipo SQA externo. El plan asigna revisores y define la evidencia de cada artefacto.
-La revisión por pares se registra en GitHub según la matriz de revisión cruzada del equipo. El vínculo con medición y mejora se documenta en la v2.0.
+Se completa el vínculo documental con medición/mejora de E2: 6.3.8 auditará listas, aprobación previa por lote, integridad de evidencias, conteos de defectos y horas de retrabajo. La revisión por pares se registra en GitHub según la matriz de revisión cruzada del equipo.
 Detalle: [[03a-Mapa-Procesos-Caracterizacion]], [[07c-Proceso-Integracion]] y [[07d-Proceso-Verificacion]]; [[Home]] (revisión cruzada).
 
 ### 5.8.7 Medición
 
-**Estado: Cubierta parcialmente (brecha).**
-La Entrega 1 ya dispone de tamaño FPA, horas, duración PERT, holgura CPM, costo, reservas y curva S; los RNF tienen umbrales y el Anexo 1 define métodos y momentos de verificación.
-El proveedor configura el monitoreo de disponibilidad desde la beta y comprueba con simulacros, antes de M4, un promedio de recuperación inferior a 43 minutos por incidente. La disponibilidad mensual y el MTBF requieren sus propios registros. En operación el cliente calcula esos indicadores y el proveedor corrige los defectos del software durante la garantía.
-La v2.0 integrará medidas de producto, calidad en uso y KPI de procesos de la Entrega 2, identificando los valores simulados y su uso en control y mejora.
-Detalle: [[06a-Intro-Estimacion]], [[06b-Presupuesto-Curva-S]], [[07d-Proceso-Verificacion]] y [[08b-Contrato]], cláusula 7.4 y Anexo 1 B.
+**Estado: Cubierta.**
+El plan conserva FPA, horas, PERT/CPM, costos, reservas y curva S e integra tres niveles de calidad: atributos de producto (25023), resultados de usuarios en contexto (25022) y desempeño del proceso (KPI). Las metas son criterios planificados, no resultados reales. El detalle GQM y las definiciones operativas se conservan en las fichas enlazadas; este resumen fija qué controla el PMP.
+
+**Producto — cuatro CAR y ocho MED.** Cada responsable lidera la recolección y su par revisa evidencia: CAR-01 Samuel Andrade/Danna; CAR-02 Juan Pablo/Samuel Andrade; CAR-03 Samuel Gutierrez/Juan Pablo; CAR-04 Danna/Samuel Gutierrez. Las medidas de producto usan escala de razón y no sustituyen la validación con actores. Las MED se verifican en ACT-11 (semanas 11–12) y ACT-20 (21–22), con las particularidades temporales indicadas.
+
+| CAR | MED y código ISO/IEC 25023:2016 | Criterio y fuente resumidos |
+|---|---|---|
+| CAR-01 Eficiencia de desempeño | MED-01 `PTb-1-G`, tiempo medio con antifraude | <2 s y sobrecarga ≤300 ms (#23/#63); registros de tiempos del navegador y del servidor y pruebas de carga. Primera recolección desde integración, semanas 10–12. |
+| CAR-01 | MED-02 `PCa-2-G`, capacidad concurrente | En M3, concurrencia del Plan de Beta. En M4, ≥500 usuarios concurrentes en cada una de 5 repeticiones, con respuesta ≤2 s (percentil 95) y 5xx <1 % (#24). Evidencia de carga controlada y registros de servidor. |
+| CAR-02 Fiabilidad | MED-03 `RAv-1-G`, disponibilidad | ≥99,9 % mensual, sin mantenimiento programado (#25). El proveedor configura el monitoreo y mide desde la beta hasta M4. En operación el cliente continúa el seguimiento mensual. Una ventana corta solo acredita el periodo observado. |
+| CAR-02 | MED-04 `RRe-1-G`, MTTR | Promedio de recuperación inferior a 43 minutos por incidente (#26), con registro del máximo individual. El proveedor realiza simulacros en semanas 12 y 21–22, antes de M4. El cliente registra los incidentes durante la operación. MED-03 y MTBF ≥1000 h se comprueban con sus propios registros. |
+| CAR-03 Seguridad | MED-05 `SCo-1-G`, protección de ítems confidenciales | X=1−A/B=1: ningún ítem confidencial expuesto sin autorización (#64), más auditoría de accesos; pruebas de permisos/bitácoras. |
+| CAR-03 | MED-06 `SNo-1-G`, firma digital de eventos | 100 % de los eventos críticos con firma digital del servidor verificable y fecha registrada, y 100 % de las alteraciones simuladas detectadas. La medida respalda la integridad y el vínculo con la sesión 2FA y se registra como necesidad `origen:implicita`. |
+| CAR-04 Usabilidad | MED-07 `UAc-1-G`, funciones utilizables por personas con discapacidad | 100 % de funciones utilizables, con auditoría WCAG 2.1 AA y texto en alertas (#32); comprobaciones automáticas y manuales. |
+| CAR-04 | MED-08 `UOp-1-G`, consistencia operativa | 100 % de diez variantes con resultado esperado en ≤3 clics (#43); pruebas del flujo, incluyendo rechazo correcto de códigos inexistentes/alterados. |
+
+Detalle: [[E2-01a-Seleccion-Caracteristicas]] y los issues CAR-01–04/MED-01–08 del plan de medición. Siete medidas tienen `origen:rnf`; MED-06 es implícita. La selección no elimina adecuación funcional, compatibilidad, mantenibilidad ni portabilidad: los RF y los RNF restantes siguen bajo pruebas dedicadas (TLS, 2FA, integridad de códigos, MTBF, autoguardado ≤5 s, archivos <100 MB, complejidad y navegadores).
+
+**Calidad en uso — tres medidas, tres escenarios.** Danna coordina protocolos y evidencia con los actores; el cliente valida en ACT-12 (semana 13) y ACT-22 (semana 25; aceptación final y cierre en ACT-24, semana 26). Efectividad y eficiencia tienen escala de razón; SUS es intervalo, no porcentaje.
+
+| Escenario / actor | Medida ISO/IEC 25022:2016 y cálculo | Umbral | Producto que influye |
+|---|---|---|---|
+| ESC-01 candidato presenta examen con cámara, antifraude y red >20 Mbps | `Ef-1-G`: sesiones que completan examen y resultado / sesiones iniciadas ×100; observación y bitácora | >80 % (#30) | CAR-01/02/04 |
+| ESC-02 empresa verifica autenticidad/vigencia por código o QR | `Ey-1-G`: promedio de segundos desde pantalla de verificación hasta confirmación; observación/telemetría, más p90 | ≤30 s promedio; ninguna exitosa >45 s | CAR-01/04/03 |
+| ESC-03 organismo crea certificación y publica examen sin formación en programación | `SUs-1-G`: media de SUS, diez ítems invertidos/ajustados y multiplicados por 2,5 | ≥80 puntos (#29) | CAR-04/01/02 |
+
+Detalle: [[E2-02a-Calidad-En-Uso]]. Ausencia de riesgo y cobertura del contexto quedan justificadamente fuera de este catálogo, sin suprimir riesgos ni pruebas. La encuesta de cinco estrellas de #31 sigue vigente; SUS no la deroga. La calidad de producto favorece los resultados en uso, pero solo las sesiones con usuarios los comprueban.
+
+**Proceso — nueve KPI.** Todos tienen escala de razón (% salvo INT-3 en horas hábiles). Los denominadores nulos se reportan N/A, conservando conteos y motivo; no se confunden con cumplimiento. Se usa inventario fijo de 15 interfaces en Inc. 1 y 23 acumuladas en Inc. 2 para INT-1.
+
+| KPI / control | Meta | Alerta | Fuente, momento y responsable |
+|---|---|---|---|
+| INT-1: interfaces listas / planificadas ×100 | 100 % (15/15 y 23/23) | <90 % una semana antes, o RI crítica sin contrato/mock revisado | Inventario, PR y CI; semanal en implementación y compuerta ACT-10/19; Danna. |
+| INT-2: corridas fallidas / válidas ×100 | ≤10 % | >20 % semanal o ≥3 fallos seguidos de una interfaz en integración | CI clasificada por causa; semanal desde semana 3, diario ACT-10/19; Danna. |
+| INT-3: suma de tiempos fallo→verde / incidentes resueltos | ≤4 h hábiles | >8 h promedio semanal o incidente >12 h en ACT-10/19 | Tiempos CI/issues; semanal desde semana 5 y diario en integración; Danna. |
+| VER-1: casos revisados por par y ejecutados con evidencia / planificados ×100 | ≥95 % total y 100 % críticos | <90 % al día 8 o <100 % en RNF seguridad/antifraude | Matriz, revisión y reportes; preparación semanal, cortes día 5 y cierre día 10 ACT-11/20; Samuel Gutierrez. |
+| VER-2: D_val / (D_ver+D_val) ×100 | ≤10 %, cero críticos | >15 % o cualquier crítico | Issues válidos por fase/severidad; cierre ACT-12/22 y cohorte piloto; Samuel Gutierrez y Danna; piloto Samuel Andrade y Danna. |
+| VER-3: horas de retrabajo por reapertura/regresión / horas de verificación ×100 | ≤15 % | >25 % | Horas e historial de issues; día 5/cierre ACT-11/20; Samuel Gutierrez; piloto Samuel Andrade. |
+| ADQ-1: servicios acordados y habilitados a tiempo / planificados ×100 | 100 % (4/4 beta, 1/1 pasarela) | Retraso ≥3 días hábiles; <75 % al día 7 de ACT-02 o sin avance formal al día 5 de ACT-14 | Acuerdos/sandboxes; semanal ACT-02/14, control de vigencia en cortes; Samuel Andrade. |
+| ADQ-2: incidencias cerradas en plazo / totales ×100 | ≥90 % y 100 % bloqueantes | <80 % o bloqueante >2 días hábiles en ACT-10/11/19/20 | Issues proveedor y cierre técnico; calendario 5.6.6; Samuel Andrade. Plazo normal ≤5 días hábiles, bloqueante ≤2. |
+| ADQ-3: gasto API real acumulado / presupuestado al mismo corte ×100 | ≤100 % | >110 % o proyección >presupuesto más contingencia RSG-10 | Consolas y hoja Semanal de 06b, sin Rc en denominador; calendario 5.6.6; Samuel Andrade con conciliación de Samuel Gutierrez. |
+
+Detalle: [[E2-03b-KPI-Integracion]], [[E2-03c-KPI-Verificacion]] y [[E2-03d-KPI-Adquisicion]]. La lectura semanal y la retrospectiva de 5.6.6 cruzan los nueve indicadores: no se desactivan pruebas para bajar fallos/gasto, no se inflan defectos triviales ni se reclasifican escapes sin doble firma; las recurrencias conservan ID y horas. La severidad se presenta en conteos por categoría, sin promediar escalas ordinales. Los KPI sirven para mejorar procesos, sin penalizar personas.
+El piloto simulado conserva cohorte y ventanas propias: 22 casos, verificación 12–17 de mayo, validación 20–21 de mayo, 11 defectos en verificación y uno en validación; sus 12 IDs no se suman nuevamente al corte integral. Sus 24 h de verificación incluyen 4,5 h de revisión, 16,5 de ejecución normal y 3 de retrabajo (1 de corrección y 2 de re-verificación), de modo que VER-3=12,5 %. Los conteos integrales requieren doble firma Samuel Gutierrez/Danna; el piloto, Samuel Andrade/Danna. Los valores 20 %→8,3 % pertenecen exclusivamente a la simulación de [[E2-04a-Ciclo-PDCA]], no a una línea base observada.
 
 ### 5.8.8 Revisiones y auditorías
 
 **Estado: Cubierta parcialmente (brecha).**
-El plan de revisión cruzada asigna revisor distinto del autor a cada artefacto y exige completar Pasos 1–7 antes de cerrar el PMP y el contrato.
+El plan de revisión cruzada asigna revisor distinto del autor a cada artefacto y exige completar Pasos 1–7 antes de cerrar PMP v1.0/contrato y revisar Pasos 1–5 de E2 antes de consolidar PMP v2.0. Tras el Actuar simulado se programan revisiones RNF de MOD-09 y MOD-10 (4–5 h estimadas por módulo) antes de ACT-20, con auditoría de 6.3.8 y verificación de cierre en ACT-22.
 Durante el desarrollo se prevén revisiones técnicas de interfaces y casos, comprobación de configuración y compuertas M1–M4; las observaciones tendrán criterio, evidencia y seguimiento.
 Las auditorías las realiza el equipo. El umbral de M3 y la identificación del Project se documentan en `B-09`.
 Detalle: [[07c-Proceso-Integracion]], [[07d-Proceso-Verificacion]], [[08b-Contrato]] y [[Home]] (revisión cruzada).
@@ -405,8 +455,10 @@ Detalle: [[07c-Proceso-Integracion]], [[07d-Proceso-Verificacion]], [[08b-Contra
 **Estado: Cubierta parcialmente (brecha).**
 ACT-11/20 verificarán requisitos y regresión sobre versiones integradas; ACT-12/22 validarán con interesados. Se contemplan pruebas funcionales, carga, seguridad, accesibilidad, navegadores y desconexión.
 Verificación revisa evidencia frente a RF/RNF; validación comprueba aptitud de uso con los cinco perfiles. Los criterios diferidos de ocho HU se completarán en M4 y no se borrarán por haber aceptado la beta.
-El enfoque está definido y queda por completar en v2.0 la medición de calidad. No se presenta como ya aplicado el refinamiento de verificación que resulte del futuro ciclo PDCA.
-Detalle: [[07d-Proceso-Verificacion]], [[04c-Modelo-Ciclo-Vida]] y [[08b-Contrato]], Anexo 1.
+El enfoque incorpora las ocho MED de producto y las tres medidas de uso de 5.8.7. El refinamiento de Actuar se formaliza como planificación v2.0 tras el piloto simulado; no se presenta como ejecutado en el sistema real.
+**Cambio en 07d v1.0→v2.0:** se conserva la revisión por pares general y se añaden lista obligatoria y aprobación previa por lote. La lista cubre seis categorías: (1) nominales con criterios Dado/Cuando/Entonces; (2) bordes/red y tamaño de archivos; (3) concurrencia, sobrecarga antifraude y mocks con latencia/fallos; (4) seguridad, permisos y auditoría; (5) WCAG 2.1 AA; (6) Chromium/Firefox/Safari/móvil. La versión v1.1 suma multimedia permitida cerca de 100 MB y escenarios de confirmación repetida con un solo cobro y una sola dispersión, conciliación en pagos y confidencialidad de apelaciones. Los casos se diseñan durante implementación y se completa cobertura después del piloto, antes de ACT-20.
+**Compuerta:** ningún lote RNF entra a ACT-20 sin aprobación registrada de un par distinto al autor del módulo. La salida exige evidencia de pruebas y corrida verde de accesibilidad en PR y pruebas con Selenium en Chromium, Firefox y Safari, con mocks que simulan fallos en develop/nocturna. Se auditan VER-1/2/3; ACT-22 comprueba sostenimiento en el alcance integral y decide si requiere otro PDCA. `07d` especifica este control.
+Detalle: [[07d-Proceso-Verificacion]], [[04c-Modelo-Ciclo-Vida]], [[08b-Contrato]], Anexo 1, [[E2-03c-KPI-Verificacion]] y [[E2-04a-Ciclo-PDCA]].
 
 ## 5.9 Planes adicionales
 
@@ -421,8 +473,8 @@ Detalle: [[02e-Requisitos-Interfaz]], [[05a-Intro-Gestion-Riesgos]], [[07e-Proce
 **Estado: Cubierta.**
 El soporte de este PMP reúne EDT, libros FPA/Poker, cronograma PERT/CPM y presupuesto con curva S; los resúmenes permiten reconstruir las cifras sin sumar estimaciones duplicadas.
 El Anexo 1 del contrato conserva aceptación por entregable, RNF y criterios diferidos; el Anexo 2 relaciona riesgos con respuestas contractuales. La revisión cruzada se registra en GitHub según la matriz de revisión cruzada del equipo (commits de verificación y comentarios).
-La tabla registra las brechas y condiciones para la actualización a v2.0.
-Detalle: [[04b-Declaracion-Alcance]], [[06a-Intro-Estimacion]], [[06b-Presupuesto-Curva-S]] y [[08b-Contrato]].
+Se agregan como soporte E2-01a, cuatro CAR y ocho MED, E2-02a, E2-03b/c/d, E2-04a con Ishikawa y E2-05a. La tabla registra el cierre documental de B-01, el mecanismo de revisión y las brechas de la v2.0.
+Detalle: [[04b-Declaracion-Alcance]], [[06a-Intro-Estimacion]], [[06b-Presupuesto-Curva-S]], [[08b-Contrato]], [[E2-01a-Seleccion-Caracteristicas]], [[E2-02a-Calidad-En-Uso]], [[E2-03b-KPI-Integracion]], [[E2-03c-KPI-Verificacion]], [[E2-03d-KPI-Adquisicion]], [[E2-04a-Ciclo-PDCA]] y [[E2-05a-Practicas-Mejora-Continua]].
 
 ### Brechas, supuestos y plan de cierre
 
@@ -430,7 +482,7 @@ Los responsables y momentos siguientes organizan el cierre propuesto; no constit
 
 | ID | Cláusulas afectadas | Brecha o condición | Responsable de cierre | Momento y evidencia necesaria |
 |---|---|---|---|---|
-| B-01 | 5.4.2; 5.6.5; 5.8.6; 5.8.7; 5.8.9 | Medición de calidad y mejora continua parcialmente integradas en v1.0; existen RNF, pruebas, medidas de planificación y acciones correctivas, pero falta el conjunto de E2. | Juan Pablo consolida; responsables de E2 aportan; Samuel Andrade revisa. | v2.0, Entrega 2: integrar medidas de producto y calidad en uso, KPI, PDCA y prácticas; distinguir datos simulados de ejecución real y conservar el historial v1.0→v2.0. |
+| B-01 | 5.4.2; 5.6.5; 5.8.6; 5.8.7; 5.8.9 | **Cerrada documentalmente en v2.0:** integradas 4 CAR/8 MED, 3 medidas de uso, 9 KPI, PDCA/Actuar y 3 prácticas. B-07 registra la revisión cruzada. | Juan Pablo consolida; responsables de E2 aportan; Samuel Andrade revisa. | Soporte: resúmenes y enlaces de estas cláusulas; mecanismo de revisión en B-07, cotejo en B-04 y 30 h en B-10. |
 | B-02 | 5.1.1.2; 5.5.1.1; 5.5.1.2; 5.6.3 | La productividad de 10 h/PF y los supuestos del conteo FPA requieren contraste durante la ejecución. | Juan Pablo y Samuel Gutierrez. | Contrastar los supuestos de diseño y la productividad al ejecutar el proyecto. Reestimar ante cambios aprobados. |
 | B-03 | 5.1.1.2; 5.5.2.2; 5.6.3 | Festivos no modelados; fechas nominales no equivalen a plazos contractuales de revisión/corrección en días hábiles colombianos. | Samuel Gutierrez, con revisión de Juan Pablo y acuerdo del cliente. | Antes del compromiso de ejecución: validar calendario y disponibilidad, registrar efecto en hitos, dependencias y contrato; conservar la base nominal mientras no exista cambio aprobado. |
 | B-04 | 5.2; 5.8.8; 5.8.9 | **Brecha declarada:** se usó el índice iTeh/SIST para estructurar el PMP. El cotejo íntegro con ISO/IEC/IEEE 16326:2009 queda fuera de la cobertura documentada. | Líderes de tailoring y revisores. | Cerrar la brecha mediante cotejo con el texto íntegro de la edición 2009. |
@@ -439,5 +491,11 @@ Los responsables y momentos siguientes organizan el cierre propuesto; no constit
 | B-07 | 5.8.6; 5.8.8; preliminares | **Mecanismo:** la revisión cruzada se registra en GitHub según la matriz de revisión cruzada del equipo (commits de verificación y comentarios). | Cuatro integrantes según rotación. Samuel Andrade revisa el PMP. | Registrar observaciones y su resolución en la evidencia de cada artefacto. |
 | B-08 | 5.1.1.2; 5.5.1.3; 5.5.2.4; 5.6.4 | **Supuestos declarados de la oferta:** tarifas internas, unidades y costos de APIs, proveedor e impuestos. | Responsables de presupuesto, adquisición y contrato. | Confirmar cotizaciones, condiciones y tratamiento tributario antes de firmar. Conciliar 06b y contrato si cambia el precio. |
 | B-09 | 5.8.8 | **Cerrada:** [[06a-Intro-Estimacion]] y `06b` registran 27 HU planificadas para M3, aceptación ≥ 26/36 según el Anexo 1, sección C, y el Project `#22` («PMP — grupo-27»). El Kanban corresponde al Project `#27`. | Autores de `06a`, `06b`, cronograma y sus revisores. | Evidencia documental en [[06a-Intro-Estimacion]] y [[06b-Presupuesto-Curva-S]]. |
+| B-10 | 5.5.2.2–5.5.2.4; 5.6.2–5.6.4; 5.8.8 | **Cambio sujeto a aprobación:** si se ejecuta el piloto, se deben autorizar las 30 h simuladas (26 Samuel Andrade + 4 Danna), con asignación y financiación. La actualización documental de 07d ya recoge los controles del piloto. | Juan Pablo consolida; Samuel Gutierrez contrasta capacidad y costo; líderes técnicos y autoridad correspondiente deciden. | Antes de ejecutar: registrar solicitud con tarifas, costo, carga diaria, financiación y efectos; aprobar y actualizar artefactos afectados si procede. Las 4–5 h por módulo de revisión final también deben encajar en la carga comprobada, sin usar holgura como financiación. |
+
+### Evidencia de revisión cruzada
+
+La rotación de revisión se describe en [[Home]]. Juan Pablo (@jangelz-unal) consolida v2.0 y Samuel Andrade (@saandrader19) la revisa; los demás artefactos siguen la rotación según su autor.
+La revisión de la v2.0 incluye comentarios de los pares en los cuatro CAR y los ocho MED, y commits de verificación de los Pasos 1–5 de E2 (§2.4 y §2.6 de la rúbrica E2). La matriz de cierre registra observaciones resueltas, enlaces, fechas y hashes. El historial de `08a-PMP` permite comparar v1.0 y v2.0. La fecha de entrega en Moodle es 2026-12-14.
 
 **Límite de aplicación:** no se marca ninguna cláusula completa como «No aplica»: todas tienen pertinencia al proyecto, aunque algunas se adapten a servicios web y al equipo académico. La ausencia de medios físicos, hardware por comprar o alta gerencia independiente es una adaptación puntual, no una razón para omitir entrega, recursos, calidad o control.

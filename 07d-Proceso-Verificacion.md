@@ -2,7 +2,12 @@
 
 > **Contexto del documento:** caracterización normativa (*tailoring*) del proceso clave **6.4.9 Verificación**, seleccionado en [[07a-Aplicacion-Normativa]] a partir del mapa de procesos ([[03a-Mapa-Procesos-Caracterizacion]]) y del ciclo de vida incremental de ProCertify ([[04c-Modelo-Ciclo-Vida]]). Lidera el ejercicio `@sgutierrezbe`, con revisión cruzada de `@jangelz-unal`. Su desempeño durante la ejecución se controla mediante los indicadores definidos en [[E2-03c-KPI-Verificacion]].
 
-> **Nota de versiones (11-dic-2026):** `07d`/PMP **v1.0** define revisión por pares general de código y casos RF/RNF. La lista obligatoria de seis categorías de RNF, su aprobación registrada como compuerta antes de ejecutar cada lote y la automatización reforzada se prueban en el piloto y se formalizan al **Actuar** de [[E2-04a-Ciclo-PDCA]] para `07d`/PMP **v2.0**, antes de `#102 [ACT-20]`. Las menciones específicas a listas por categoría y compuertas previas en el tailoring y en la narración de esta página describen el estado consolidado v2.0; al aplicarlas a la beta son una ilustración del procedimiento mejorado, no evidencia de que esos controles específicos existieran en v1.0. Esta nota fija el antes/después sin cambiar las decisiones del tailoring.
+> **Historial de versiones.**
+>
+> | Versión | Entrega | Cambio |
+> |---|---|---|
+> | v1.0 | Entrega 1 | Revisión por pares general de código y de casos RF/RNF. |
+> | v2.0 | Entrega 2 | Al **Actuar** de [[E2-04a-Ciclo-PDCA]] se formalizan la lista obligatoria de seis categorías de RNF, la compuerta de revisión aprobada antes de ejecutar cada lote y la ejecución automatizada (accesibilidad y Selenium) como criterio de salida, antes de `#102 [ACT-20]`. Las menciones a listas por categoría y compuertas previas en esta página describen este estado v2.0. |
 
 ---
 

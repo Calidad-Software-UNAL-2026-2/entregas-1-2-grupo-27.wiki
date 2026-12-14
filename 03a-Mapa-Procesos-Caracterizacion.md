@@ -30,7 +30,7 @@ De los procesos de ciclo de vida de la **ISO/IEC/IEEE 12207:2017** se selecciona
 | 6.4.7 Implementación | Clave | Construye los microservicios, el frontend y la base de datos |
 | 6.4.8 Integración | Clave | Une los microservicios entre sí y con los servicios externos `RI-01` a `RI-06` |
 | 6.4.9 Verificación | Clave | Comprueba los criterios de aceptación de los RF y las métricas de los RNF (≤ 2 s, ≤ 300 ms, 99,9 %, TLS 1.3, WCAG AA) |
-| 6.4.11 Validación | Clave | La beta con usuarios selectos decide el visto bueno (70 % de historias de usuario, SUS > 80) |
+| 6.4.11 Validación | Clave | La beta con usuarios selectos decide el visto bueno (70 % de historias de usuario) y la validación final verifica la usabilidad (SUS ≥ 80) |
 | 6.1.1 Adquisición | De apoyo | ProCertify no construye la IA, el antifraude, la pasarela, el 2FA ni el correo: los adquiere a proveedores |
 | 6.3.5 Gestión de la configuración | De apoyo | Cuatro personas trabajan en paralelo sobre código, wiki e issues con línea base de requisitos |
 | 6.3.8 Aseguramiento de la calidad | De apoyo | Asegura que los productos y los procesos cumplan lo planificado (revisión cruzada entre integrantes) |
@@ -45,7 +45,7 @@ De los procesos de ciclo de vida de la **ISO/IEC/IEEE 12207:2017** se selecciona
 - **6.4.3 Definición de requisitos del sistema/software:** los `[RF]` y `[RNF]` se escriben directamente como requisitos del software dentro de 6.4.2.
 - **6.4.6 Análisis del sistema:** los análisis de rendimiento y capacidad se hacen dentro de 6.4.4 al evaluar la arquitectura frente a los RNF.
 - **6.4.10 Transición:** el despliegue de la beta y de la versión final se trata dentro de 6.4.8 y 6.4.11.
-- **6.4.12 Operación, 6.4.13 Mantenimiento y 6.4.14 Retiro:** ocurren después de entregar la versión final, fuera del horizonte de 6 meses del proyecto.
+- **6.4.12 Operación, 6.4.13 Mantenimiento y 6.4.14 Disposición final (*Disposal*):** ocurren después de entregar la versión final, fuera del horizonte de 6 meses del proyecto. El soporte correctivo durante la garantía de 90 días no requiere 6.4.13: se cubre dentro de **6.1.2 Suministro**, actividad e) «Deliver and support the product or service.» *(Trad.: «Entregar y dar soporte al producto o servicio.»)* (ISO/IEC/IEEE 12207:2017, p. 28). La operación de la plataforma después de la entrega corresponde al cliente (`08b-Contrato`, cláusulas 3 y 7.4).
 
 ## 3. Caracterización de los procesos
 
@@ -152,7 +152,7 @@ De los procesos de ciclo de vida de la **ISO/IEC/IEEE 12207:2017** se selecciona
 - **Tipo:** Clave
 - **Justificación de la selección:** cada módulo necesita un diseño detallado antes de construirse, en especial los de mayor riesgo técnico: el examen adaptativo (`[MOD-04]`) y el antifraude (`[MOD-05]`).
 - **Entradas:** descripción de la arquitectura, `[RF]` de cada módulo, RNF de usabilidad y accesibilidad.
-- **Actividades:** diseñar cada microservicio; diseñar el modelo de datos SQL; diseñar la interfaz en React según WCAG AA (`RNF-10`) y la meta de usabilidad SUS > 80 (`RNF-07`).
+- **Actividades:** diseñar cada microservicio; diseñar el modelo de datos SQL; diseñar la interfaz en React según WCAG AA (`RNF-10`) y la meta de usabilidad SUS ≥ 80 (`RNF-07`).
 - **Salidas:** especificaciones de diseño por módulo, modelo de datos, prototipos de interfaz.
 - **Recursos:** integrantes con rol técnico, herramientas de diseño y prototipado.
 
@@ -214,7 +214,7 @@ flowchart TB
 
     subgraph CLA["PROCESOS CLAVE / MISIONALES"]
         direction LR
-        C1["6.4.2 Necesidades y<br/>requisitos de interesados"] --> C2["6.4.4 Definición de<br/>la arquitectura"]
+        C1["6.4.2 Definición de necesidades<br/>y requisitos de los interesados"] --> C2["6.4.4 Definición de<br/>la arquitectura"]
         C2 --> C3["6.4.5 Definición<br/>del diseño"]
         C3 --> C4["6.4.7 Implementación"]
         C4 --> C5["6.4.8 Integración"]
